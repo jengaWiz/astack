@@ -40,8 +40,6 @@ DEFAULT_AGENTS: dict[str, list[str]] = {
     "codex": [
         "codex",
         "exec",
-        "-s",
-        "workspace-write",
         "--approve-for-me",
         PROMPT_PLACEHOLDER,
     ],
