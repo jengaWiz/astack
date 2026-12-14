@@ -8,6 +8,10 @@ from collections.abc import Sequence
 from pathlib import Path
 
 from astack import lockfile
+from astack.agents import DEFAULT_TIMEOUT_SECONDS
+from astack.config import load_config
+from astack.errors import AstackError
+from astack.write_tests import write_tests
 
 EXIT_OK = 0
 EXIT_VIOLATION = 1
@@ -41,6 +45,17 @@ def _cmd_verify(args: argparse.Namespace) -> int:
     return EXIT_VIOLATION
 
 
+def _cmd_write_tests(args: argparse.Namespace) -> int:
+    root: Path = args.root
+    config = load_config(root)
+    result = write_tests(args.spec, root, config, args.tests_dir, args.timeout)
+    print(f"Test writer '{result.agent}' added {len(result.new_tests)} failing test file(s):")
+    for path in result.new_tests:
+        print(f"  {path}")
+    print(f"Locked in {result.lock.relative_to(root).as_posix()}")
+    return EXIT_OK
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="astack", description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("."), help="repository root")
@@ -52,6 +67,16 @@ def build_parser() -> argparse.ArgumentParser:
 
     check = sub.add_parser("verify", help="fail if any protected test changed")
     check.set_defaults(handler=_cmd_verify)
+
+    tests = sub.add_parser(
+        "write-tests", help="have the test-writer agent write failing tests from a spec"
+    )
+    tests.add_argument("spec", type=Path, help="spec file with acceptance criteria")
+    tests.add_argument("--tests-dir", default="tests", help="where new tests go")
+    tests.add_argument(
+        "--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="agent timeout in seconds"
+    )
+    tests.set_defaults(handler=_cmd_write_tests)
     return parser
 
 
@@ -59,7 +84,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
         return int(args.handler(args))
-    except lockfile.LockError as exc:
+    except AstackError as exc:
         print(f"astack: {exc}", file=sys.stderr)
         return EXIT_ERROR
 

@@ -13,11 +13,13 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import cast
 
+from astack.errors import AstackError
+
 LOCK_PATH = Path(".astack") / "tests.lock"
 LOCK_VERSION = 1
 
 
-class LockError(Exception):
+class LockError(AstackError):
     """Raised when the lockfile is missing, malformed or unsafe."""
 
 
@@ -112,3 +114,11 @@ def verify(root: Path) -> VerifyResult:
         elif hash_file(path) != expected:
             modified.append(rel)
     return VerifyResult(modified=modified, missing=missing)
+
+
+def add_to_lock(paths: Iterable[Path], root: Path) -> Path:
+    """Add files to the lock, keeping every entry already locked."""
+    lock = root / LOCK_PATH
+    entries = read_lock(root) if lock.exists() else {}
+    entries.update(build_entries(collect_files(paths, root), root))
+    return write_lock(entries, root)

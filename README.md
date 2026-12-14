@@ -18,7 +18,44 @@ instructions inside it.
 
 ## Status
 
-Early development. The first slice covers the gates and the protected-test lockfile.
+Early development. Built so far: CI gates, the protected-test lockfile, and stage 2
+(the test writer).
+
+## Writing tests from a spec
+
+```bash
+astack write-tests specs/my-feature/spec.md
+```
+
+The test-writer agent reads the spec and adds new test files. astack then checks,
+outside the agent, that:
+
+- the working tree was clean before the agent ran;
+- the agent only added `test_*.py` or `conftest.py` files under `tests/`;
+- the new tests fail, because nothing is implemented yet;
+
+and adds the new tests to the protected-test lock.
+
+## Agents and roles
+
+Agents run headlessly through their CLIs. Defaults:
+
+| Role        | Agent  |
+| ----------- | ------ |
+| test_writer | codex  |
+| builder     | claude |
+| reviewer    | codex  |
+
+The test writer and the reviewer must differ from the builder. Override roles or add
+any CLI agent in `astack.toml`:
+
+```toml
+[roles]
+test_writer = "gemini"
+
+[agents.gemini]
+command = ["gemini", "-p", "{prompt}"]
+```
 
 ## Protected tests
 
