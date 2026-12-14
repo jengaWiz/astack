@@ -30,8 +30,21 @@ CONFIG_FILE = "astack.toml"
 PROMPT_PLACEHOLDER = "{prompt}"
 
 DEFAULT_AGENTS: dict[str, list[str]] = {
-    "claude": ["claude", "-p", PROMPT_PLACEHOLDER],
-    "codex": ["codex", "exec", PROMPT_PLACEHOLDER],
+    "claude": [
+        "claude",
+        "-p",
+        "--permission-mode",
+        "bypassPermissions",
+        PROMPT_PLACEHOLDER,
+    ],
+    "codex": [
+        "codex",
+        "exec",
+        "-s",
+        "workspace-write",
+        "--approve-for-me",
+        PROMPT_PLACEHOLDER,
+    ],
     "gemini": ["gemini", "-p", PROMPT_PLACEHOLDER],
 }
 DEFAULT_ROLES: dict[str, str] = {
