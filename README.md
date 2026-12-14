@@ -30,7 +30,13 @@ astack verify           # fail if any protected test was edited or deleted
 ```
 
 New test files are allowed. Edits to locked tests fail CI. If a locked test is
-wrong, the agent raises a dispute and a human fixes the test and re-locks it.
+wrong, the agent files a **Test dispute** issue (template in `.github/ISSUE_TEMPLATE/`)
+and a human fixes the test and re-locks it.
+
+## Pull requests
+
+Every PR uses the evidence template in `.github/pull_request_template.md`:
+acceptance criteria are ticked only with real output attached.
 
 ## License
 
