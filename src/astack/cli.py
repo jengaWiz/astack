@@ -13,6 +13,7 @@ from astack.build import build
 from astack.config import load_config
 from astack.errors import AstackError
 from astack.review import review
+from astack.run import run
 from astack.write_tests import write_tests
 
 EXIT_OK = 0
@@ -81,6 +82,17 @@ def _cmd_review(args: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+def _cmd_run(args: argparse.Namespace) -> int:
+    root: Path = args.root
+    config = load_config(root)
+    result = run(args.spec, root, config, args.tests_dir, args.base, args.timeout)
+    print(f"Pipeline complete for {args.spec.name}:")
+    print(f"  Tests written: {len(result.write_tests.new_tests)} file(s)")
+    print(f"  Build: {result.build.tests_passed}/{result.build.tests_total} tests passed")
+    print(f"  Review: {result.review.output_path.relative_to(root).as_posix()}")
+    return EXIT_OK
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="astack", description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("."), help="repository root")
@@ -118,6 +130,15 @@ def build_parser() -> argparse.ArgumentParser:
         "--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="agent timeout in seconds"
     )
     rev.set_defaults(handler=_cmd_review)
+
+    run_cmd = sub.add_parser("run", help="run the full pipeline: write-tests → build → review")
+    run_cmd.add_argument("spec", type=Path, help="spec file with acceptance criteria")
+    run_cmd.add_argument("--tests-dir", default="tests", help="where new tests go")
+    run_cmd.add_argument("--base", default="main", help="base branch for git diff (default: main)")
+    run_cmd.add_argument(
+        "--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="agent timeout in seconds"
+    )
+    run_cmd.set_defaults(handler=_cmd_run)
     return parser
 
 
