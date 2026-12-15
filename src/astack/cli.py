@@ -9,8 +9,10 @@ from pathlib import Path
 
 from astack import lockfile
 from astack.agents import DEFAULT_TIMEOUT_SECONDS
+from astack.build import build
 from astack.config import load_config
 from astack.errors import AstackError
+from astack.review import review
 from astack.write_tests import write_tests
 
 EXIT_OK = 0
@@ -45,6 +47,17 @@ def _cmd_verify(args: argparse.Namespace) -> int:
     return EXIT_VIOLATION
 
 
+def _cmd_build(args: argparse.Namespace) -> int:
+    root: Path = args.root
+    config = load_config(root)
+    result = build(args.spec, root, config, args.timeout)
+    print(f"Builder '{result.agent}' finished. {len(result.files_changed)} file(s) changed.")
+    for path in result.files_changed:
+        print(f"  {path}")
+    print(f"Tests: {result.tests_passed}/{result.tests_total} passed.")
+    return EXIT_OK
+
+
 def _cmd_write_tests(args: argparse.Namespace) -> int:
     root: Path = args.root
     config = load_config(root)
@@ -53,6 +66,18 @@ def _cmd_write_tests(args: argparse.Namespace) -> int:
     for path in result.new_tests:
         print(f"  {path}")
     print(f"Locked in {result.lock.relative_to(root).as_posix()}")
+    return EXIT_OK
+
+
+def _cmd_review(args: argparse.Namespace) -> int:
+    root: Path = args.root
+    config = load_config(root)
+    diff_file: Path | None = args.diff_file
+    result = review(args.spec, root, config, diff_file, args.base, args.timeout)
+    print(
+        f"Reviewer '{result.agent}' findings written to "
+        f"{result.output_path.relative_to(root).as_posix()}"
+    )
     return EXIT_OK
 
 
@@ -77,6 +102,22 @@ def build_parser() -> argparse.ArgumentParser:
         "--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="agent timeout in seconds"
     )
     tests.set_defaults(handler=_cmd_write_tests)
+
+    build_cmd = sub.add_parser("build", help="have the builder agent implement the feature")
+    build_cmd.add_argument("spec", type=Path, help="spec file with acceptance criteria")
+    build_cmd.add_argument(
+        "--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="agent timeout in seconds"
+    )
+    build_cmd.set_defaults(handler=_cmd_build)
+
+    rev = sub.add_parser("review", help="have the reviewer agent review a diff against a spec")
+    rev.add_argument("spec", type=Path, help="spec file with acceptance criteria")
+    rev.add_argument("--diff-file", type=Path, default=None, help="path to diff file")
+    rev.add_argument("--base", default="main", help="base branch for git diff (default: main)")
+    rev.add_argument(
+        "--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="agent timeout in seconds"
+    )
+    rev.set_defaults(handler=_cmd_review)
     return parser
 
 
