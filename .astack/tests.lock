@@ -4,6 +4,7 @@
     "tests/test_agents.py": "b4cc78f3af39a471aeb70896eb85d474f2158355d88e8e61b49a95be0ff873dc",
     "tests/test_config.py": "f97a4cac9414574064bcc7862541282da24c3cd48dba3b7e962620231f858bfc",
     "tests/test_lockfile.py": "3ccd2671324b1a5a2f1927ca8b0b6f96c626840881ed913a1c4e7545dba10be3",
+    "tests/test_math.py": "0fca9f37fcfbb165b36dc5ce24c2b06a6b3345788a70e69adc20af95b05aecec",
     "tests/test_write_tests.py": "7c1d339a21b77cdfbe3d9589ec1e559b534eb37abeab0d297a62baa2fa176ffd"
   }
 }
