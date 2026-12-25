@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from collections.abc import Sequence
 from pathlib import Path
 
 from astack import lockfile
 from astack.agents import DEFAULT_TIMEOUT_SECONDS
+from astack.benchmark import benchmark, render_comparison
 from astack.build import build
 from astack.config import load_config
 from astack.errors import AstackError
@@ -102,6 +104,18 @@ def _cmd_mutate(args: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+def _cmd_benchmark(args: argparse.Namespace) -> int:
+    root: Path = args.root
+    result = benchmark(root, args.repo, args.ref)
+    md = render_comparison(result)
+    print(md)
+    output = root / ".astack" / "benchmark.json"
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(result.to_dict(), indent=2))
+    print(f"Full results written to {output.relative_to(root).as_posix()}")
+    return EXIT_OK
+
+
 def _cmd_run(args: argparse.Namespace) -> int:
     root: Path = args.root
     config = load_config(root)
@@ -160,6 +174,13 @@ def build_parser() -> argparse.ArgumentParser:
     )
     mut.add_argument("--timeout", type=int, default=600, help="mutmut timeout in seconds")
     mut.set_defaults(handler=_cmd_mutate)
+
+    bench = sub.add_parser("benchmark", help="compare plain-agent vs astack pipeline on tasks")
+    bench.add_argument("repo", help="git URL of the target repository")
+    bench.add_argument(
+        "--ref", default="benchmark-v0", help="git ref to clone (default: benchmark-v0)"
+    )
+    bench.set_defaults(handler=_cmd_benchmark)
 
     run_cmd = sub.add_parser("run", help="run the full pipeline: write-tests → build → review")
     run_cmd.add_argument("spec", type=Path, help="spec file with acceptance criteria")
