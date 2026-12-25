@@ -12,6 +12,7 @@ from astack.agents import DEFAULT_TIMEOUT_SECONDS
 from astack.build import build
 from astack.config import load_config
 from astack.errors import AstackError
+from astack.mutate import DEFAULT_THRESHOLD, mutate
 from astack.review import review
 from astack.run import run
 from astack.write_tests import write_tests
@@ -82,6 +83,25 @@ def _cmd_review(args: argparse.Namespace) -> int:
     return EXIT_OK
 
 
+def _cmd_mutate(args: argparse.Namespace) -> int:
+    root: Path = args.root
+    result = mutate(root, threshold=args.threshold, timeout=args.timeout)
+    print(f"Mutation score: {result.score}% ({result.killed}/{result.total} killed)")
+    if result.survivors:
+        print(f"Surviving mutants ({result.survived}):")
+        for s in result.survivors[:20]:
+            print(f"  {s}")
+        if result.survived > 20:
+            print(f"  ... and {result.survived - 20} more")
+    if not result.passed:
+        print(
+            f"FAIL: mutation score {result.score}% is below threshold {result.threshold}%",
+            file=sys.stderr,
+        )
+        return EXIT_VIOLATION
+    return EXIT_OK
+
+
 def _cmd_run(args: argparse.Namespace) -> int:
     root: Path = args.root
     config = load_config(root)
@@ -130,6 +150,16 @@ def build_parser() -> argparse.ArgumentParser:
         "--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="agent timeout in seconds"
     )
     rev.set_defaults(handler=_cmd_review)
+
+    mut = sub.add_parser("mutate", help="run mutation testing and enforce a score threshold")
+    mut.add_argument(
+        "--threshold",
+        type=float,
+        default=DEFAULT_THRESHOLD,
+        help=f"minimum mutation score percent (default: {DEFAULT_THRESHOLD})",
+    )
+    mut.add_argument("--timeout", type=int, default=600, help="mutmut timeout in seconds")
+    mut.set_defaults(handler=_cmd_mutate)
 
     run_cmd = sub.add_parser("run", help="run the full pipeline: write-tests → build → review")
     run_cmd.add_argument("spec", type=Path, help="spec file with acceptance criteria")
