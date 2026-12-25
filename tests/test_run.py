@@ -53,6 +53,18 @@ def repo(tmp_path: Path) -> Path:
     (root / "calc.py").write_text("")
     (root / "spec.md").write_text(SPEC)
     git(root, "init", "-q")
+    subprocess.run(
+        ["git", "config", "user.name", "test"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+    )
+    subprocess.run(
+        ["git", "config", "user.email", "test@test"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+    )
     git(root, "add", "-A")
     git(root, "commit", "-q", "-m", "init")
     # Tag main so git diff main...HEAD works
