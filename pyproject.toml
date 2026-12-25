@@ -36,5 +36,9 @@ include = ["src", "tests"]
 typeCheckingMode = "strict"
 pythonVersion = "3.12"
 
+[tool.mutmut]
+paths_to_mutate = ["src/astack/"]
+pytest_add_cli_args = ["--ignore=tests/test_math.py"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

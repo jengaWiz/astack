@@ -1,0 +1,347 @@
+{
+    "exit_code_by_key": {
+        "astack.agents.x_build_argv__mutmut_1": null,
+        "astack.agents.x_build_argv__mutmut_2": null,
+        "astack.agents.x_build_argv__mutmut_3": null,
+        "astack.agents.x_run_agent__mutmut_1": null,
+        "astack.agents.x_run_agent__mutmut_2": null,
+        "astack.agents.x_run_agent__mutmut_3": null,
+        "astack.agents.x_run_agent__mutmut_4": null,
+        "astack.agents.x_run_agent__mutmut_5": null,
+        "astack.agents.x_run_agent__mutmut_6": null,
+        "astack.agents.x_run_agent__mutmut_7": null,
+        "astack.agents.x_run_agent__mutmut_8": null,
+        "astack.agents.x_run_agent__mutmut_9": null,
+        "astack.agents.x_run_agent__mutmut_10": null,
+        "astack.agents.x_run_agent__mutmut_11": null,
+        "astack.agents.x_run_agent__mutmut_12": null,
+        "astack.agents.x_run_agent__mutmut_13": null,
+        "astack.agents.x_run_agent__mutmut_14": null,
+        "astack.agents.x_run_agent__mutmut_15": null,
+        "astack.agents.x_run_agent__mutmut_16": null,
+        "astack.agents.x_run_agent__mutmut_17": null,
+        "astack.agents.x_run_agent__mutmut_18": null,
+        "astack.agents.x_run_agent__mutmut_19": null,
+        "astack.agents.x_run_agent__mutmut_20": null,
+        "astack.agents.x_run_agent__mutmut_21": null,
+        "astack.agents.x_run_agent__mutmut_22": null,
+        "astack.agents.x_run_agent__mutmut_23": null,
+        "astack.agents.x_run_agent__mutmut_24": null,
+        "astack.agents.x_run_agent__mutmut_25": null,
+        "astack.agents.x_run_agent__mutmut_26": null,
+        "astack.agents.x_run_agent__mutmut_27": null,
+        "astack.agents.x_run_agent__mutmut_28": null,
+        "astack.agents.x_run_agent__mutmut_29": null,
+        "astack.agents.x_run_agent__mutmut_30": null,
+        "astack.agents.x_run_agent__mutmut_31": null,
+        "astack.agents.x_run_agent__mutmut_32": null,
+        "astack.agents.x_run_agent__mutmut_33": null,
+        "astack.agents.x_run_agent__mutmut_34": null,
+        "astack.agents.x_run_agent__mutmut_35": null
+    },
+    "hash_by_function_name": {
+        "x_build_argv": "a5653d907648",
+        "x_run_agent": "f7f268b12a9e"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {},
+    "estimated_durations_by_key": {},
+    "source_span_by_key": {
+        "astack.agents.x_build_argv__mutmut_1": [
+            34,
+            12,
+            34,
+            58
+        ],
+        "astack.agents.x_build_argv__mutmut_2": [
+            34,
+            12,
+            34,
+            58
+        ],
+        "astack.agents.x_build_argv__mutmut_3": [
+            34,
+            26,
+            34,
+            48
+        ],
+        "astack.agents.x_run_agent__mutmut_1": [
+            44,
+            4,
+            44,
+            38
+        ],
+        "astack.agents.x_run_agent__mutmut_2": [
+            44,
+            11,
+            44,
+            38
+        ],
+        "astack.agents.x_run_agent__mutmut_3": [
+            44,
+            11,
+            44,
+            38
+        ],
+        "astack.agents.x_run_agent__mutmut_4": [
+            44,
+            11,
+            44,
+            38
+        ],
+        "astack.agents.x_run_agent__mutmut_5": [
+            44,
+            11,
+            44,
+            38
+        ],
+        "astack.agents.x_run_agent__mutmut_6": [
+            45,
+            7,
+            45,
+            28
+        ],
+        "astack.agents.x_run_agent__mutmut_7": [
+            45,
+            25,
+            45,
+            26
+        ],
+        "astack.agents.x_run_agent__mutmut_8": [
+            45,
+            29,
+            45,
+            31
+        ],
+        "astack.agents.x_run_agent__mutmut_9": [
+            46,
+            14,
+            46,
+            88
+        ],
+        "astack.agents.x_run_agent__mutmut_10": [
+            46,
+            67,
+            46,
+            68
+        ],
+        "astack.agents.x_run_agent__mutmut_11": [
+            49,
+            8,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_12": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_13": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_14": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_15": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_16": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_17": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_18": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_19": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_20": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_21": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_22": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_23": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_24": [
+            52,
+            27,
+            52,
+            31
+        ],
+        "astack.agents.x_run_agent__mutmut_25": [
+            53,
+            17,
+            53,
+            21
+        ],
+        "astack.agents.x_run_agent__mutmut_26": [
+            55,
+            18,
+            55,
+            23
+        ],
+        "astack.agents.x_run_agent__mutmut_27": [
+            58,
+            14,
+            58,
+            70
+        ],
+        "astack.agents.x_run_agent__mutmut_28": [
+            59,
+            11,
+            59,
+            71
+        ],
+        "astack.agents.x_run_agent__mutmut_29": [
+            59,
+            11,
+            59,
+            71
+        ],
+        "astack.agents.x_run_agent__mutmut_30": [
+            59,
+            11,
+            59,
+            71
+        ],
+        "astack.agents.x_run_agent__mutmut_31": [
+            59,
+            11,
+            59,
+            71
+        ],
+        "astack.agents.x_run_agent__mutmut_32": [
+            59,
+            11,
+            59,
+            71
+        ],
+        "astack.agents.x_run_agent__mutmut_33": [
+            59,
+            11,
+            59,
+            71
+        ],
+        "astack.agents.x_run_agent__mutmut_34": [
+            59,
+            11,
+            59,
+            71
+        ],
+        "astack.agents.x_run_agent__mutmut_35": [
+            59,
+            11,
+            59,
+            71
+        ]
+    },
+    "removed_span_by_key": {
+        "astack.agents.x_run_agent__mutmut_1": [
+            44,
+            11,
+            44,
+            38
+        ],
+        "astack.agents.x_run_agent__mutmut_6": [
+            45,
+            20,
+            45,
+            27
+        ],
+        "astack.agents.x_run_agent__mutmut_9": [
+            46,
+            25,
+            46,
+            87
+        ],
+        "astack.agents.x_run_agent__mutmut_11": [
+            49,
+            15,
+            56,
+            9
+        ],
+        "astack.agents.x_run_agent__mutmut_27": [
+            58,
+            25,
+            58,
+            69
+        ],
+        "astack.agents.x_run_agent__mutmut_29": [
+            59,
+            29,
+            59,
+            44
+        ],
+        "astack.agents.x_run_agent__mutmut_30": [
+            59,
+            46,
+            59,
+            57
+        ],
+        "astack.agents.x_run_agent__mutmut_31": [
+            59,
+            59,
+            59,
+            70
+        ],
+        "astack.agents.x_run_agent__mutmut_33": [
+            59,
+            29,
+            59,
+            44
+        ],
+        "astack.agents.x_run_agent__mutmut_34": [
+            59,
+            46,
+            59,
+            57
+        ],
+        "astack.agents.x_run_agent__mutmut_35": [
+            59,
+            59,
+            59,
+            70
+        ]
+    }
+}

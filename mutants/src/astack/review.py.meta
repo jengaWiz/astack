@@ -1,0 +1,968 @@
+{
+    "exit_code_by_key": {
+        "astack.review.x__read_spec__mutmut_1": null,
+        "astack.review.x__read_spec__mutmut_2": null,
+        "astack.review.x__read_spec__mutmut_3": null,
+        "astack.review.x__read_spec__mutmut_4": null,
+        "astack.review.x__read_spec__mutmut_5": null,
+        "astack.review.x__read_spec__mutmut_6": null,
+        "astack.review.x__read_spec__mutmut_7": null,
+        "astack.review.x__get_diff__mutmut_1": null,
+        "astack.review.x__get_diff__mutmut_2": null,
+        "astack.review.x__get_diff__mutmut_3": null,
+        "astack.review.x__get_diff__mutmut_4": null,
+        "astack.review.x__get_diff__mutmut_5": null,
+        "astack.review.x__get_diff__mutmut_6": null,
+        "astack.review.x__get_diff__mutmut_7": null,
+        "astack.review.x__get_diff__mutmut_8": null,
+        "astack.review.x__get_diff__mutmut_9": null,
+        "astack.review.x__get_diff__mutmut_10": null,
+        "astack.review.x__get_diff__mutmut_11": null,
+        "astack.review.x__get_diff__mutmut_12": null,
+        "astack.review.x__get_diff__mutmut_13": null,
+        "astack.review.x__get_diff__mutmut_14": null,
+        "astack.review.x__get_diff__mutmut_15": null,
+        "astack.review.x__get_diff__mutmut_16": null,
+        "astack.review.x__get_diff__mutmut_17": null,
+        "astack.review.x__get_diff__mutmut_18": null,
+        "astack.review.x__get_diff__mutmut_19": null,
+        "astack.review.x__get_diff__mutmut_20": null,
+        "astack.review.x__get_diff__mutmut_21": null,
+        "astack.review.x__get_diff__mutmut_22": null,
+        "astack.review.x__get_diff__mutmut_23": null,
+        "astack.review.x__get_diff__mutmut_24": null,
+        "astack.review.x__get_diff__mutmut_25": null,
+        "astack.review.x__get_diff__mutmut_26": null,
+        "astack.review.x__get_diff__mutmut_27": null,
+        "astack.review.x__get_diff__mutmut_28": null,
+        "astack.review.x__get_diff__mutmut_29": null,
+        "astack.review.x__get_diff__mutmut_30": null,
+        "astack.review.x__get_diff__mutmut_31": null,
+        "astack.review.x__get_diff__mutmut_32": null,
+        "astack.review.x_build_prompt__mutmut_1": null,
+        "astack.review.x_build_prompt__mutmut_2": null,
+        "astack.review.x_build_prompt__mutmut_3": null,
+        "astack.review.x_build_prompt__mutmut_4": null,
+        "astack.review.x_build_prompt__mutmut_5": null,
+        "astack.review.x_build_prompt__mutmut_6": null,
+        "astack.review.x_build_prompt__mutmut_7": null,
+        "astack.review.x_build_prompt__mutmut_8": null,
+        "astack.review.x__write_evidence__mutmut_1": null,
+        "astack.review.x__write_evidence__mutmut_2": null,
+        "astack.review.x__write_evidence__mutmut_3": null,
+        "astack.review.x__write_evidence__mutmut_4": null,
+        "astack.review.x__write_evidence__mutmut_5": null,
+        "astack.review.x__write_evidence__mutmut_6": null,
+        "astack.review.x__write_evidence__mutmut_7": null,
+        "astack.review.x__write_evidence__mutmut_8": null,
+        "astack.review.x__write_evidence__mutmut_9": null,
+        "astack.review.x__write_evidence__mutmut_10": null,
+        "astack.review.x__write_evidence__mutmut_11": null,
+        "astack.review.x__write_evidence__mutmut_12": null,
+        "astack.review.x__write_evidence__mutmut_13": null,
+        "astack.review.x__write_evidence__mutmut_14": null,
+        "astack.review.x__write_evidence__mutmut_15": null,
+        "astack.review.x__write_evidence__mutmut_16": null,
+        "astack.review.x_review__mutmut_1": null,
+        "astack.review.x_review__mutmut_2": null,
+        "astack.review.x_review__mutmut_3": null,
+        "astack.review.x_review__mutmut_4": null,
+        "astack.review.x_review__mutmut_5": null,
+        "astack.review.x_review__mutmut_6": null,
+        "astack.review.x_review__mutmut_7": null,
+        "astack.review.x_review__mutmut_8": null,
+        "astack.review.x_review__mutmut_9": null,
+        "astack.review.x_review__mutmut_10": null,
+        "astack.review.x_review__mutmut_11": null,
+        "astack.review.x_review__mutmut_12": null,
+        "astack.review.x_review__mutmut_13": null,
+        "astack.review.x_review__mutmut_14": null,
+        "astack.review.x_review__mutmut_15": null,
+        "astack.review.x_review__mutmut_16": null,
+        "astack.review.x_review__mutmut_17": null,
+        "astack.review.x_review__mutmut_18": null,
+        "astack.review.x_review__mutmut_19": null,
+        "astack.review.x_review__mutmut_20": null,
+        "astack.review.x_review__mutmut_21": null,
+        "astack.review.x_review__mutmut_22": null,
+        "astack.review.x_review__mutmut_23": null,
+        "astack.review.x_review__mutmut_24": null,
+        "astack.review.x_review__mutmut_25": null,
+        "astack.review.x_review__mutmut_26": null,
+        "astack.review.x_review__mutmut_27": null,
+        "astack.review.x_review__mutmut_28": null,
+        "astack.review.x_review__mutmut_29": null,
+        "astack.review.x_review__mutmut_30": null,
+        "astack.review.x_review__mutmut_31": null,
+        "astack.review.x_review__mutmut_32": null,
+        "astack.review.x_review__mutmut_33": null,
+        "astack.review.x_review__mutmut_34": null,
+        "astack.review.x_review__mutmut_35": null,
+        "astack.review.x_review__mutmut_36": null,
+        "astack.review.x_review__mutmut_37": null,
+        "astack.review.x_review__mutmut_38": null,
+        "astack.review.x_review__mutmut_39": null,
+        "astack.review.x_review__mutmut_40": null,
+        "astack.review.x_review__mutmut_41": null,
+        "astack.review.x_review__mutmut_42": null,
+        "astack.review.x_review__mutmut_43": null,
+        "astack.review.x_review__mutmut_44": null,
+        "astack.review.x_review__mutmut_45": null,
+        "astack.review.x_review__mutmut_46": null,
+        "astack.review.x_review__mutmut_47": null,
+        "astack.review.x_review__mutmut_48": null,
+        "astack.review.x_review__mutmut_49": null,
+        "astack.review.x_review__mutmut_50": null,
+        "astack.review.x_review__mutmut_51": null,
+        "astack.review.x_review__mutmut_52": null,
+        "astack.review.x_review__mutmut_53": null
+    },
+    "hash_by_function_name": {
+        "x__read_spec": "f05ee41c7ade",
+        "x__get_diff": "414a3f8e6f80",
+        "x_build_prompt": "091ffdaed3cf",
+        "x__write_evidence": "baa385ea69bf",
+        "x_review": "89ae6eac004f"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {},
+    "estimated_durations_by_key": {},
+    "source_span_by_key": {
+        "astack.review.x__read_spec__mutmut_1": [
+            59,
+            8,
+            59,
+            52
+        ],
+        "astack.review.x__read_spec__mutmut_2": [
+            59,
+            15,
+            59,
+            52
+        ],
+        "astack.review.x__read_spec__mutmut_3": [
+            59,
+            44,
+            59,
+            51
+        ],
+        "astack.review.x__read_spec__mutmut_4": [
+            59,
+            44,
+            59,
+            51
+        ],
+        "astack.review.x__read_spec__mutmut_5": [
+            61,
+            14,
+            61,
+            65
+        ],
+        "astack.review.x__read_spec__mutmut_6": [
+            62,
+            7,
+            62,
+            23
+        ],
+        "astack.review.x__read_spec__mutmut_7": [
+            63,
+            14,
+            63,
+            56
+        ],
+        "astack.review.x__get_diff__mutmut_1": [
+            68,
+            17,
+            68,
+            23
+        ],
+        "astack.review.x__get_diff__mutmut_2": [
+            70,
+            12,
+            70,
+            56
+        ],
+        "astack.review.x__get_diff__mutmut_3": [
+            70,
+            19,
+            70,
+            56
+        ],
+        "astack.review.x__get_diff__mutmut_4": [
+            70,
+            48,
+            70,
+            55
+        ],
+        "astack.review.x__get_diff__mutmut_5": [
+            70,
+            48,
+            70,
+            55
+        ],
+        "astack.review.x__get_diff__mutmut_6": [
+            72,
+            18,
+            72,
+            74
+        ],
+        "astack.review.x__get_diff__mutmut_7": [
+            74,
+            8,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_8": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_9": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_10": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_11": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_12": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_13": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_14": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_15": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_16": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_17": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_18": [
+            75,
+            13,
+            75,
+            18
+        ],
+        "astack.review.x__get_diff__mutmut_19": [
+            75,
+            13,
+            75,
+            18
+        ],
+        "astack.review.x__get_diff__mutmut_20": [
+            75,
+            20,
+            75,
+            26
+        ],
+        "astack.review.x__get_diff__mutmut_21": [
+            75,
+            20,
+            75,
+            26
+        ],
+        "astack.review.x__get_diff__mutmut_22": [
+            77,
+            27,
+            77,
+            31
+        ],
+        "astack.review.x__get_diff__mutmut_23": [
+            78,
+            17,
+            78,
+            21
+        ],
+        "astack.review.x__get_diff__mutmut_24": [
+            79,
+            18,
+            79,
+            23
+        ],
+        "astack.review.x__get_diff__mutmut_25": [
+            81,
+            26,
+            81,
+            31
+        ],
+        "astack.review.x__get_diff__mutmut_26": [
+            81,
+            30,
+            81,
+            31
+        ],
+        "astack.review.x__get_diff__mutmut_27": [
+            82,
+            18,
+            82,
+            72
+        ],
+        "astack.review.x__get_diff__mutmut_28": [
+            83,
+            8,
+            83,
+            26
+        ],
+        "astack.review.x__get_diff__mutmut_29": [
+            84,
+            7,
+            84,
+            23
+        ],
+        "astack.review.x__get_diff__mutmut_30": [
+            85,
+            14,
+            85,
+            61
+        ],
+        "astack.review.x__get_diff__mutmut_31": [
+            85,
+            26,
+            85,
+            60
+        ],
+        "astack.review.x__get_diff__mutmut_32": [
+            85,
+            26,
+            85,
+            60
+        ],
+        "astack.review.x_build_prompt__mutmut_1": [
+            90,
+            4,
+            90,
+            32
+        ],
+        "astack.review.x_build_prompt__mutmut_2": [
+            90,
+            11,
+            90,
+            32
+        ],
+        "astack.review.x_build_prompt__mutmut_3": [
+            91,
+            11,
+            91,
+            81
+        ],
+        "astack.review.x_build_prompt__mutmut_4": [
+            91,
+            11,
+            91,
+            81
+        ],
+        "astack.review.x_build_prompt__mutmut_5": [
+            91,
+            11,
+            91,
+            81
+        ],
+        "astack.review.x_build_prompt__mutmut_6": [
+            91,
+            11,
+            91,
+            81
+        ],
+        "astack.review.x_build_prompt__mutmut_7": [
+            91,
+            11,
+            91,
+            81
+        ],
+        "astack.review.x_build_prompt__mutmut_8": [
+            91,
+            11,
+            91,
+            81
+        ],
+        "astack.review.x__write_evidence__mutmut_1": [
+            95,
+            4,
+            95,
+            38
+        ],
+        "astack.review.x__write_evidence__mutmut_2": [
+            95,
+            19,
+            95,
+            38
+        ],
+        "astack.review.x__write_evidence__mutmut_3": [
+            96,
+            4,
+            96,
+            51
+        ],
+        "astack.review.x__write_evidence__mutmut_4": [
+            96,
+            4,
+            96,
+            51
+        ],
+        "astack.review.x__write_evidence__mutmut_5": [
+            96,
+            4,
+            96,
+            51
+        ],
+        "astack.review.x__write_evidence__mutmut_6": [
+            96,
+            4,
+            96,
+            51
+        ],
+        "astack.review.x__write_evidence__mutmut_7": [
+            96,
+            31,
+            96,
+            35
+        ],
+        "astack.review.x__write_evidence__mutmut_8": [
+            96,
+            46,
+            96,
+            50
+        ],
+        "astack.review.x__write_evidence__mutmut_9": [
+            97,
+            4,
+            97,
+            46
+        ],
+        "astack.review.x__write_evidence__mutmut_10": [
+            97,
+            18,
+            97,
+            46
+        ],
+        "astack.review.x__write_evidence__mutmut_11": [
+            98,
+            4,
+            98,
+            54
+        ],
+        "astack.review.x__write_evidence__mutmut_12": [
+            98,
+            4,
+            98,
+            54
+        ],
+        "astack.review.x__write_evidence__mutmut_13": [
+            98,
+            4,
+            98,
+            54
+        ],
+        "astack.review.x__write_evidence__mutmut_14": [
+            98,
+            4,
+            98,
+            54
+        ],
+        "astack.review.x__write_evidence__mutmut_15": [
+            98,
+            46,
+            98,
+            53
+        ],
+        "astack.review.x__write_evidence__mutmut_16": [
+            98,
+            46,
+            98,
+            53
+        ],
+        "astack.review.x_review__mutmut_1": [
+            107,
+            16,
+            107,
+            22
+        ],
+        "astack.review.x_review__mutmut_2": [
+            107,
+            16,
+            107,
+            22
+        ],
+        "astack.review.x_review__mutmut_3": [
+            110,
+            4,
+            110,
+            43
+        ],
+        "astack.review.x_review__mutmut_4": [
+            110,
+            11,
+            110,
+            43
+        ],
+        "astack.review.x_review__mutmut_5": [
+            110,
+            11,
+            110,
+            43
+        ],
+        "astack.review.x_review__mutmut_6": [
+            110,
+            11,
+            110,
+            43
+        ],
+        "astack.review.x_review__mutmut_7": [
+            110,
+            11,
+            110,
+            43
+        ],
+        "astack.review.x_review__mutmut_8": [
+            110,
+            11,
+            110,
+            43
+        ],
+        "astack.review.x_review__mutmut_9": [
+            110,
+            11,
+            110,
+            43
+        ],
+        "astack.review.x_review__mutmut_10": [
+            111,
+            4,
+            111,
+            42
+        ],
+        "astack.review.x_review__mutmut_11": [
+            111,
+            13,
+            111,
+            42
+        ],
+        "astack.review.x_review__mutmut_12": [
+            111,
+            13,
+            111,
+            42
+        ],
+        "astack.review.x_review__mutmut_13": [
+            111,
+            13,
+            111,
+            42
+        ],
+        "astack.review.x_review__mutmut_14": [
+            111,
+            13,
+            111,
+            42
+        ],
+        "astack.review.x_review__mutmut_15": [
+            112,
+            4,
+            112,
+            50
+        ],
+        "astack.review.x_review__mutmut_16": [
+            112,
+            20,
+            112,
+            50
+        ],
+        "astack.review.x_review__mutmut_17": [
+            112,
+            39,
+            112,
+            49
+        ],
+        "astack.review.x_review__mutmut_18": [
+            112,
+            39,
+            112,
+            49
+        ],
+        "astack.review.x_review__mutmut_19": [
+            113,
+            4,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_20": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_21": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_22": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_23": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_24": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_25": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_26": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_27": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_28": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_29": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_30": [
+            114,
+            7,
+            114,
+            20
+        ],
+        "astack.review.x_review__mutmut_31": [
+            115,
+            8,
+            115,
+            66
+        ],
+        "astack.review.x_review__mutmut_32": [
+            115,
+            17,
+            115,
+            66
+        ],
+        "astack.review.x_review__mutmut_33": [
+            115,
+            39,
+            115,
+            43
+        ],
+        "astack.review.x_review__mutmut_34": [
+            115,
+            40,
+            115,
+            43
+        ],
+        "astack.review.x_review__mutmut_35": [
+            115,
+            49,
+            115,
+            66
+        ],
+        "astack.review.x_review__mutmut_36": [
+            115,
+            49,
+            115,
+            66
+        ],
+        "astack.review.x_review__mutmut_37": [
+            116,
+            14,
+            116,
+            84
+        ],
+        "astack.review.x_review__mutmut_38": [
+            118,
+            4,
+            118,
+            36
+        ],
+        "astack.review.x_review__mutmut_39": [
+            119,
+            7,
+            119,
+            19
+        ],
+        "astack.review.x_review__mutmut_40": [
+            120,
+            8,
+            120,
+            50
+        ],
+        "astack.review.x_review__mutmut_41": [
+            120,
+            19,
+            120,
+            50
+        ],
+        "astack.review.x_review__mutmut_42": [
+            120,
+            19,
+            120,
+            50
+        ],
+        "astack.review.x_review__mutmut_43": [
+            121,
+            4,
+            121,
+            49
+        ],
+        "astack.review.x_review__mutmut_44": [
+            121,
+            18,
+            121,
+            49
+        ],
+        "astack.review.x_review__mutmut_45": [
+            121,
+            18,
+            121,
+            49
+        ],
+        "astack.review.x_review__mutmut_46": [
+            121,
+            18,
+            121,
+            49
+        ],
+        "astack.review.x_review__mutmut_47": [
+            121,
+            18,
+            121,
+            49
+        ],
+        "astack.review.x_review__mutmut_48": [
+            122,
+            11,
+            122,
+            79
+        ],
+        "astack.review.x_review__mutmut_49": [
+            122,
+            11,
+            122,
+            79
+        ],
+        "astack.review.x_review__mutmut_50": [
+            122,
+            11,
+            122,
+            79
+        ],
+        "astack.review.x_review__mutmut_51": [
+            122,
+            11,
+            122,
+            79
+        ],
+        "astack.review.x_review__mutmut_52": [
+            122,
+            11,
+            122,
+            79
+        ],
+        "astack.review.x_review__mutmut_53": [
+            122,
+            11,
+            122,
+            79
+        ]
+    },
+    "removed_span_by_key": {
+        "astack.review.x__read_spec__mutmut_1": [
+            59,
+            15,
+            59,
+            52
+        ],
+        "astack.review.x__read_spec__mutmut_5": [
+            61,
+            26,
+            61,
+            64
+        ],
+        "astack.review.x__read_spec__mutmut_7": [
+            63,
+            26,
+            63,
+            55
+        ],
+        "astack.review.x__get_diff__mutmut_2": [
+            70,
+            19,
+            70,
+            56
+        ],
+        "astack.review.x__get_diff__mutmut_6": [
+            72,
+            30,
+            72,
+            73
+        ],
+        "astack.review.x__get_diff__mutmut_7": [
+            74,
+            15,
+            80,
+            9
+        ],
+        "astack.review.x__get_diff__mutmut_8": [
+            75,
+            12,
+            75,
+            45
+        ],
+        "astack.review.x__get_diff__mutmut_13": [
+            75,
+            12,
+            75,
+            45
+        ],
+        "astack.review.x__get_diff__mutmut_27": [
+            82,
+            30,
+            82,
+            71
+        ],
+        "astack.review.x__get_diff__mutmut_28": [
+            83,
+            15,
+            83,
+            26
+        ],
+        "astack.review.x_build_prompt__mutmut_1": [
+            90,
+            11,
+            90,
+            32
+        ],
+        "astack.review.x_build_prompt__mutmut_3": [
+            91,
+            34,
+            91,
+            58
+        ],
+        "astack.review.x_build_prompt__mutmut_6": [
+            91,
+            34,
+            91,
+            58
+        ],
+        "astack.review.x__write_evidence__mutmut_1": [
+            95,
+            19,
+            95,
+            38
+        ],
+        "astack.review.x__write_evidence__mutmut_9": [
+            97,
+            18,
+            97,
+            46
+        ],
+        "astack.review.x_review__mutmut_3": [
+            110,
+            11,
+            110,
+            43
+        ],
+        "astack.review.x_review__mutmut_10": [
+            111,
+            13,
+            111,
+            42
+        ],
+        "astack.review.x_review__mutmut_15": [
+            112,
+            20,
+            112,
+            50
+        ],
+        "astack.review.x_review__mutmut_19": [
+            113,
+            13,
+            113,
+            60
+        ],
+        "astack.review.x_review__mutmut_31": [
+            115,
+            17,
+            115,
+            66
+        ],
+        "astack.review.x_review__mutmut_37": [
+            116,
+            26,
+            116,
+            83
+        ],
+        "astack.review.x_review__mutmut_38": [
+            118,
+            15,
+            118,
+            36
+        ],
+        "astack.review.x_review__mutmut_43": [
+            121,
+            18,
+            121,
+            49
+        ]
+    }
+}

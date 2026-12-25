@@ -1,0 +1,1073 @@
+{
+    "exit_code_by_key": {
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_1": null,
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_2": null,
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_3": null,
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_4": null,
+        "astack.config.x__parse_agents__mutmut_1": null,
+        "astack.config.x__parse_agents__mutmut_2": null,
+        "astack.config.x__parse_agents__mutmut_3": null,
+        "astack.config.x__parse_agents__mutmut_4": null,
+        "astack.config.x__parse_agents__mutmut_5": null,
+        "astack.config.x__parse_agents__mutmut_6": null,
+        "astack.config.x__parse_agents__mutmut_7": null,
+        "astack.config.x__parse_agents__mutmut_8": null,
+        "astack.config.x__parse_agents__mutmut_9": null,
+        "astack.config.x__parse_agents__mutmut_10": null,
+        "astack.config.x__parse_agents__mutmut_11": null,
+        "astack.config.x__parse_agents__mutmut_12": null,
+        "astack.config.x__parse_agents__mutmut_13": null,
+        "astack.config.x__parse_agents__mutmut_14": null,
+        "astack.config.x__parse_agents__mutmut_15": null,
+        "astack.config.x__parse_agents__mutmut_16": null,
+        "astack.config.x__parse_agents__mutmut_17": null,
+        "astack.config.x__parse_agents__mutmut_18": null,
+        "astack.config.x__parse_agents__mutmut_19": null,
+        "astack.config.x__parse_agents__mutmut_20": null,
+        "astack.config.x__parse_agents__mutmut_21": null,
+        "astack.config.x__parse_agents__mutmut_22": null,
+        "astack.config.x__parse_agents__mutmut_23": null,
+        "astack.config.x__parse_agents__mutmut_24": null,
+        "astack.config.x__parse_agents__mutmut_25": null,
+        "astack.config.x__parse_agents__mutmut_26": null,
+        "astack.config.x__parse_agents__mutmut_27": null,
+        "astack.config.x__parse_agents__mutmut_28": null,
+        "astack.config.x__parse_agents__mutmut_29": null,
+        "astack.config.x__parse_agents__mutmut_30": null,
+        "astack.config.x__parse_agents__mutmut_31": null,
+        "astack.config.x__parse_agents__mutmut_32": null,
+        "astack.config.x__parse_agents__mutmut_33": null,
+        "astack.config.x__parse_agents__mutmut_34": null,
+        "astack.config.x__parse_agents__mutmut_35": null,
+        "astack.config.x__parse_agents__mutmut_36": null,
+        "astack.config.x__parse_agents__mutmut_37": null,
+        "astack.config.x__parse_agents__mutmut_38": null,
+        "astack.config.x__parse_agents__mutmut_39": null,
+        "astack.config.x__parse_agents__mutmut_40": null,
+        "astack.config.x__parse_agents__mutmut_41": null,
+        "astack.config.x__parse_agents__mutmut_42": null,
+        "astack.config.x__parse_agents__mutmut_43": null,
+        "astack.config.x__parse_agents__mutmut_44": null,
+        "astack.config.x__parse_agents__mutmut_45": null,
+        "astack.config.x__parse_agents__mutmut_46": null,
+        "astack.config.x__parse_agents__mutmut_47": null,
+        "astack.config.x__parse_agents__mutmut_48": null,
+        "astack.config.x__parse_agents__mutmut_49": null,
+        "astack.config.x__parse_agents__mutmut_50": null,
+        "astack.config.x__parse_agents__mutmut_51": null,
+        "astack.config.x__parse_roles__mutmut_1": null,
+        "astack.config.x__parse_roles__mutmut_2": null,
+        "astack.config.x__parse_roles__mutmut_3": null,
+        "astack.config.x__parse_roles__mutmut_4": null,
+        "astack.config.x__parse_roles__mutmut_5": null,
+        "astack.config.x__parse_roles__mutmut_6": null,
+        "astack.config.x__parse_roles__mutmut_7": null,
+        "astack.config.x__parse_roles__mutmut_8": null,
+        "astack.config.x__parse_roles__mutmut_9": null,
+        "astack.config.x__parse_roles__mutmut_10": null,
+        "astack.config.x__parse_roles__mutmut_11": null,
+        "astack.config.x__parse_roles__mutmut_12": null,
+        "astack.config.x__parse_roles__mutmut_13": null,
+        "astack.config.x__parse_roles__mutmut_14": null,
+        "astack.config.x__parse_roles__mutmut_15": null,
+        "astack.config.x__parse_roles__mutmut_16": null,
+        "astack.config.x__validate__mutmut_1": null,
+        "astack.config.x__validate__mutmut_2": null,
+        "astack.config.x__validate__mutmut_3": null,
+        "astack.config.x__validate__mutmut_4": null,
+        "astack.config.x__validate__mutmut_5": null,
+        "astack.config.x__validate__mutmut_6": null,
+        "astack.config.x__validate__mutmut_7": null,
+        "astack.config.x__validate__mutmut_8": null,
+        "astack.config.x__validate__mutmut_9": null,
+        "astack.config.x__validate__mutmut_10": null,
+        "astack.config.x__validate__mutmut_11": null,
+        "astack.config.x__validate__mutmut_12": null,
+        "astack.config.x__validate__mutmut_13": null,
+        "astack.config.x__validate__mutmut_14": null,
+        "astack.config.x__validate__mutmut_15": null,
+        "astack.config.x__validate__mutmut_16": null,
+        "astack.config.x__validate__mutmut_17": null,
+        "astack.config.x__validate__mutmut_18": null,
+        "astack.config.x_load_config__mutmut_1": null,
+        "astack.config.x_load_config__mutmut_2": null,
+        "astack.config.x_load_config__mutmut_3": null,
+        "astack.config.x_load_config__mutmut_4": null,
+        "astack.config.x_load_config__mutmut_5": null,
+        "astack.config.x_load_config__mutmut_6": null,
+        "astack.config.x_load_config__mutmut_7": null,
+        "astack.config.x_load_config__mutmut_8": null,
+        "astack.config.x_load_config__mutmut_9": null,
+        "astack.config.x_load_config__mutmut_10": null,
+        "astack.config.x_load_config__mutmut_11": null,
+        "astack.config.x_load_config__mutmut_12": null,
+        "astack.config.x_load_config__mutmut_13": null,
+        "astack.config.x_load_config__mutmut_14": null,
+        "astack.config.x_load_config__mutmut_15": null,
+        "astack.config.x_load_config__mutmut_16": null,
+        "astack.config.x_load_config__mutmut_17": null,
+        "astack.config.x_load_config__mutmut_18": null,
+        "astack.config.x_load_config__mutmut_19": null,
+        "astack.config.x_load_config__mutmut_20": null,
+        "astack.config.x_load_config__mutmut_21": null,
+        "astack.config.x_load_config__mutmut_22": null,
+        "astack.config.x_load_config__mutmut_23": null,
+        "astack.config.x_load_config__mutmut_24": null,
+        "astack.config.x_load_config__mutmut_25": null,
+        "astack.config.x_load_config__mutmut_26": null,
+        "astack.config.x_load_config__mutmut_27": null,
+        "astack.config.x_load_config__mutmut_28": null,
+        "astack.config.x_load_config__mutmut_29": null,
+        "astack.config.x_load_config__mutmut_30": null,
+        "astack.config.x_load_config__mutmut_31": null,
+        "astack.config.x_load_config__mutmut_32": null,
+        "astack.config.x_load_config__mutmut_33": null,
+        "astack.config.x_load_config__mutmut_34": null,
+        "astack.config.x_load_config__mutmut_35": null,
+        "astack.config.x_load_config__mutmut_36": null
+    },
+    "hash_by_function_name": {
+        "x\u01c1Config\u01c1command_for": "1b6b5ca90bdc",
+        "x__parse_agents": "517e2ac8703f",
+        "x__parse_roles": "e972ea3de9d5",
+        "x__validate": "d45d3be274c0",
+        "x_load_config": "e7b757143752"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {},
+    "estimated_durations_by_key": {},
+    "source_span_by_key": {
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_1": [
+            66,
+            16,
+            66,
+            22
+        ],
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_2": [
+            67,
+            18,
+            67,
+            54
+        ],
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_3": [
+            68,
+            8,
+            68,
+            31
+        ],
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_4": [
+            69,
+            21,
+            69,
+            44
+        ],
+        "astack.config.x__parse_agents__mutmut_1": [
+            73,
+            7,
+            73,
+            32
+        ],
+        "astack.config.x__parse_agents__mutmut_2": [
+            74,
+            14,
+            74,
+            53
+        ],
+        "astack.config.x__parse_agents__mutmut_3": [
+            74,
+            26,
+            74,
+            52
+        ],
+        "astack.config.x__parse_agents__mutmut_4": [
+            74,
+            26,
+            74,
+            52
+        ],
+        "astack.config.x__parse_agents__mutmut_5": [
+            75,
+            4,
+            75,
+            37
+        ],
+        "astack.config.x__parse_agents__mutmut_6": [
+            76,
+            22,
+            76,
+            52
+        ],
+        "astack.config.x__parse_agents__mutmut_7": [
+            76,
+            22,
+            76,
+            52
+        ],
+        "astack.config.x__parse_agents__mutmut_8": [
+            76,
+            22,
+            76,
+            52
+        ],
+        "astack.config.x__parse_agents__mutmut_9": [
+            76,
+            22,
+            76,
+            52
+        ],
+        "astack.config.x__parse_agents__mutmut_10": [
+            76,
+            27,
+            76,
+            46
+        ],
+        "astack.config.x__parse_agents__mutmut_11": [
+            76,
+            27,
+            76,
+            46
+        ],
+        "astack.config.x__parse_agents__mutmut_12": [
+            77,
+            11,
+            77,
+            37
+        ],
+        "astack.config.x__parse_agents__mutmut_13": [
+            78,
+            18,
+            78,
+            65
+        ],
+        "astack.config.x__parse_agents__mutmut_14": [
+            79,
+            8,
+            79,
+            64
+        ],
+        "astack.config.x__parse_agents__mutmut_15": [
+            79,
+            18,
+            79,
+            64
+        ],
+        "astack.config.x__parse_agents__mutmut_16": [
+            79,
+            18,
+            79,
+            49
+        ],
+        "astack.config.x__parse_agents__mutmut_17": [
+            79,
+            18,
+            79,
+            49
+        ],
+        "astack.config.x__parse_agents__mutmut_18": [
+            79,
+            18,
+            79,
+            49
+        ],
+        "astack.config.x__parse_agents__mutmut_19": [
+            79,
+            18,
+            79,
+            49
+        ],
+        "astack.config.x__parse_agents__mutmut_20": [
+            79,
+            23,
+            79,
+            42
+        ],
+        "astack.config.x__parse_agents__mutmut_21": [
+            79,
+            23,
+            79,
+            42
+        ],
+        "astack.config.x__parse_agents__mutmut_22": [
+            79,
+            54,
+            79,
+            63
+        ],
+        "astack.config.x__parse_agents__mutmut_23": [
+            79,
+            54,
+            79,
+            63
+        ],
+        "astack.config.x__parse_agents__mutmut_24": [
+            80,
+            11,
+            80,
+            55
+        ],
+        "astack.config.x__parse_agents__mutmut_25": [
+            80,
+            11,
+            80,
+            40
+        ],
+        "astack.config.x__parse_agents__mutmut_26": [
+            80,
+            44,
+            80,
+            55
+        ],
+        "astack.config.x__parse_agents__mutmut_27": [
+            81,
+            18,
+            81,
+            82
+        ],
+        "astack.config.x__parse_agents__mutmut_28": [
+            82,
+            8,
+            82,
+            45
+        ],
+        "astack.config.x__parse_agents__mutmut_29": [
+            82,
+            16,
+            82,
+            45
+        ],
+        "astack.config.x__parse_agents__mutmut_30": [
+            82,
+            16,
+            82,
+            45
+        ],
+        "astack.config.x__parse_agents__mutmut_31": [
+            82,
+            16,
+            82,
+            45
+        ],
+        "astack.config.x__parse_agents__mutmut_32": [
+            82,
+            16,
+            82,
+            45
+        ],
+        "astack.config.x__parse_agents__mutmut_33": [
+            82,
+            21,
+            82,
+            35
+        ],
+        "astack.config.x__parse_agents__mutmut_34": [
+            82,
+            21,
+            82,
+            35
+        ],
+        "astack.config.x__parse_agents__mutmut_35": [
+            83,
+            11,
+            83,
+            59
+        ],
+        "astack.config.x__parse_agents__mutmut_36": [
+            83,
+            15,
+            83,
+            59
+        ],
+        "astack.config.x__parse_agents__mutmut_37": [
+            84,
+            18,
+            84,
+            81
+        ],
+        "astack.config.x__parse_agents__mutmut_38": [
+            85,
+            8,
+            85,
+            42
+        ],
+        "astack.config.x__parse_agents__mutmut_39": [
+            85,
+            18,
+            85,
+            42
+        ],
+        "astack.config.x__parse_agents__mutmut_40": [
+            85,
+            18,
+            85,
+            42
+        ],
+        "astack.config.x__parse_agents__mutmut_41": [
+            85,
+            18,
+            85,
+            42
+        ],
+        "astack.config.x__parse_agents__mutmut_42": [
+            85,
+            18,
+            85,
+            42
+        ],
+        "astack.config.x__parse_agents__mutmut_43": [
+            85,
+            23,
+            85,
+            34
+        ],
+        "astack.config.x__parse_agents__mutmut_44": [
+            85,
+            23,
+            85,
+            34
+        ],
+        "astack.config.x__parse_agents__mutmut_45": [
+            86,
+            11,
+            86,
+            44
+        ],
+        "astack.config.x__parse_agents__mutmut_46": [
+            86,
+            44,
+            86,
+            49
+        ],
+        "astack.config.x__parse_agents__mutmut_47": [
+            86,
+            48,
+            86,
+            49
+        ],
+        "astack.config.x__parse_agents__mutmut_48": [
+            87,
+            18,
+            90,
+            13
+        ],
+        "astack.config.x__parse_agents__mutmut_49": [
+            89,
+            16,
+            89,
+            48
+        ],
+        "astack.config.x__parse_agents__mutmut_50": [
+            89,
+            16,
+            89,
+            48
+        ],
+        "astack.config.x__parse_agents__mutmut_51": [
+            91,
+            8,
+            91,
+            30
+        ],
+        "astack.config.x__parse_roles__mutmut_1": [
+            96,
+            7,
+            96,
+            32
+        ],
+        "astack.config.x__parse_roles__mutmut_2": [
+            97,
+            14,
+            97,
+            52
+        ],
+        "astack.config.x__parse_roles__mutmut_3": [
+            97,
+            26,
+            97,
+            51
+        ],
+        "astack.config.x__parse_roles__mutmut_4": [
+            97,
+            26,
+            97,
+            51
+        ],
+        "astack.config.x__parse_roles__mutmut_5": [
+            98,
+            4,
+            98,
+            30
+        ],
+        "astack.config.x__parse_roles__mutmut_6": [
+            99,
+            23,
+            99,
+            53
+        ],
+        "astack.config.x__parse_roles__mutmut_7": [
+            99,
+            23,
+            99,
+            53
+        ],
+        "astack.config.x__parse_roles__mutmut_8": [
+            99,
+            23,
+            99,
+            53
+        ],
+        "astack.config.x__parse_roles__mutmut_9": [
+            99,
+            23,
+            99,
+            53
+        ],
+        "astack.config.x__parse_roles__mutmut_10": [
+            99,
+            28,
+            99,
+            47
+        ],
+        "astack.config.x__parse_roles__mutmut_11": [
+            99,
+            28,
+            99,
+            47
+        ],
+        "astack.config.x__parse_roles__mutmut_12": [
+            100,
+            16,
+            100,
+            22
+        ],
+        "astack.config.x__parse_roles__mutmut_13": [
+            101,
+            18,
+            101,
+            65
+        ],
+        "astack.config.x__parse_roles__mutmut_14": [
+            102,
+            11,
+            102,
+            37
+        ],
+        "astack.config.x__parse_roles__mutmut_15": [
+            103,
+            18,
+            103,
+            64
+        ],
+        "astack.config.x__parse_roles__mutmut_16": [
+            104,
+            8,
+            104,
+            27
+        ],
+        "astack.config.x__validate__mutmut_1": [
+            110,
+            17,
+            110,
+            23
+        ],
+        "astack.config.x__validate__mutmut_2": [
+            111,
+            18,
+            111,
+            73
+        ],
+        "astack.config.x__validate__mutmut_3": [
+            112,
+            13,
+            112,
+            26
+        ],
+        "astack.config.x__validate__mutmut_4": [
+            112,
+            13,
+            112,
+            26
+        ],
+        "astack.config.x__validate__mutmut_5": [
+            112,
+            27,
+            112,
+            47
+        ],
+        "astack.config.x__validate__mutmut_6": [
+            112,
+            37,
+            112,
+            46
+        ],
+        "astack.config.x__validate__mutmut_7": [
+            112,
+            37,
+            112,
+            46
+        ],
+        "astack.config.x__validate__mutmut_8": [
+            113,
+            14,
+            113,
+            77
+        ],
+        "astack.config.x__validate__mutmut_9": [
+            113,
+            26,
+            113,
+            76
+        ],
+        "astack.config.x__validate__mutmut_10": [
+            113,
+            26,
+            113,
+            76
+        ],
+        "astack.config.x__validate__mutmut_11": [
+            114,
+            13,
+            114,
+            23
+        ],
+        "astack.config.x__validate__mutmut_12": [
+            114,
+            13,
+            114,
+            23
+        ],
+        "astack.config.x__validate__mutmut_13": [
+            114,
+            24,
+            114,
+            44
+        ],
+        "astack.config.x__validate__mutmut_14": [
+            114,
+            34,
+            114,
+            43
+        ],
+        "astack.config.x__validate__mutmut_15": [
+            114,
+            34,
+            114,
+            43
+        ],
+        "astack.config.x__validate__mutmut_16": [
+            115,
+            14,
+            115,
+            74
+        ],
+        "astack.config.x__validate__mutmut_17": [
+            115,
+            26,
+            115,
+            73
+        ],
+        "astack.config.x__validate__mutmut_18": [
+            115,
+            26,
+            115,
+            73
+        ],
+        "astack.config.x_load_config__mutmut_1": [
+            119,
+            4,
+            119,
+            70
+        ],
+        "astack.config.x_load_config__mutmut_2": [
+            119,
+            20,
+            119,
+            29
+        ],
+        "astack.config.x_load_config__mutmut_3": [
+            120,
+            4,
+            120,
+            31
+        ],
+        "astack.config.x_load_config__mutmut_4": [
+            120,
+            12,
+            120,
+            31
+        ],
+        "astack.config.x_load_config__mutmut_5": [
+            121,
+            4,
+            121,
+            29
+        ],
+        "astack.config.x_load_config__mutmut_6": [
+            121,
+            11,
+            121,
+            29
+        ],
+        "astack.config.x_load_config__mutmut_7": [
+            124,
+            12,
+            124,
+            65
+        ],
+        "astack.config.x_load_config__mutmut_8": [
+            124,
+            18,
+            124,
+            65
+        ],
+        "astack.config.x_load_config__mutmut_9": [
+            124,
+            32,
+            124,
+            64
+        ],
+        "astack.config.x_load_config__mutmut_10": [
+            124,
+            56,
+            124,
+            63
+        ],
+        "astack.config.x_load_config__mutmut_11": [
+            124,
+            56,
+            124,
+            63
+        ],
+        "astack.config.x_load_config__mutmut_12": [
+            126,
+            18,
+            126,
+            72
+        ],
+        "astack.config.x_load_config__mutmut_13": [
+            127,
+            8,
+            127,
+            59
+        ],
+        "astack.config.x_load_config__mutmut_14": [
+            127,
+            22,
+            127,
+            58
+        ],
+        "astack.config.x_load_config__mutmut_15": [
+            127,
+            36,
+            127,
+            57
+        ],
+        "astack.config.x_load_config__mutmut_16": [
+            127,
+            36,
+            127,
+            57
+        ],
+        "astack.config.x_load_config__mutmut_17": [
+            127,
+            36,
+            127,
+            57
+        ],
+        "astack.config.x_load_config__mutmut_18": [
+            127,
+            36,
+            127,
+            57
+        ],
+        "astack.config.x_load_config__mutmut_19": [
+            127,
+            44,
+            127,
+            52
+        ],
+        "astack.config.x_load_config__mutmut_20": [
+            127,
+            44,
+            127,
+            52
+        ],
+        "astack.config.x_load_config__mutmut_21": [
+            128,
+            8,
+            128,
+            56
+        ],
+        "astack.config.x_load_config__mutmut_22": [
+            128,
+            21,
+            128,
+            55
+        ],
+        "astack.config.x_load_config__mutmut_23": [
+            128,
+            34,
+            128,
+            54
+        ],
+        "astack.config.x_load_config__mutmut_24": [
+            128,
+            34,
+            128,
+            54
+        ],
+        "astack.config.x_load_config__mutmut_25": [
+            128,
+            34,
+            128,
+            54
+        ],
+        "astack.config.x_load_config__mutmut_26": [
+            128,
+            34,
+            128,
+            54
+        ],
+        "astack.config.x_load_config__mutmut_27": [
+            128,
+            42,
+            128,
+            49
+        ],
+        "astack.config.x_load_config__mutmut_28": [
+            128,
+            42,
+            128,
+            49
+        ],
+        "astack.config.x_load_config__mutmut_29": [
+            129,
+            4,
+            129,
+            28
+        ],
+        "astack.config.x_load_config__mutmut_30": [
+            129,
+            4,
+            129,
+            28
+        ],
+        "astack.config.x_load_config__mutmut_31": [
+            129,
+            4,
+            129,
+            28
+        ],
+        "astack.config.x_load_config__mutmut_32": [
+            129,
+            4,
+            129,
+            28
+        ],
+        "astack.config.x_load_config__mutmut_33": [
+            130,
+            11,
+            130,
+            45
+        ],
+        "astack.config.x_load_config__mutmut_34": [
+            130,
+            11,
+            130,
+            45
+        ],
+        "astack.config.x_load_config__mutmut_35": [
+            130,
+            11,
+            130,
+            45
+        ],
+        "astack.config.x_load_config__mutmut_36": [
+            130,
+            11,
+            130,
+            45
+        ]
+    },
+    "removed_span_by_key": {
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_2": [
+            67,
+            30,
+            67,
+            53
+        ],
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_3": [
+            68,
+            15,
+            68,
+            31
+        ],
+        "astack.config.x\u01c1Config\u01c1command_for__mutmut_4": [
+            69,
+            26,
+            69,
+            43
+        ],
+        "astack.config.x__parse_agents__mutmut_5": [
+            75,
+            35,
+            75,
+            37
+        ],
+        "astack.config.x__parse_agents__mutmut_13": [
+            78,
+            30,
+            78,
+            64
+        ],
+        "astack.config.x__parse_agents__mutmut_14": [
+            79,
+            18,
+            79,
+            64
+        ],
+        "astack.config.x__parse_agents__mutmut_27": [
+            81,
+            30,
+            81,
+            81
+        ],
+        "astack.config.x__parse_agents__mutmut_28": [
+            82,
+            16,
+            82,
+            45
+        ],
+        "astack.config.x__parse_agents__mutmut_36": [
+            83,
+            19,
+            83,
+            58
+        ],
+        "astack.config.x__parse_agents__mutmut_37": [
+            84,
+            30,
+            84,
+            80
+        ],
+        "astack.config.x__parse_agents__mutmut_38": [
+            85,
+            18,
+            85,
+            42
+        ],
+        "astack.config.x__parse_agents__mutmut_48": [
+            88,
+            16,
+            89,
+            48
+        ],
+        "astack.config.x__parse_roles__mutmut_5": [
+            98,
+            28,
+            98,
+            30
+        ],
+        "astack.config.x__parse_roles__mutmut_13": [
+            101,
+            30,
+            101,
+            64
+        ],
+        "astack.config.x__parse_roles__mutmut_15": [
+            103,
+            30,
+            103,
+            63
+        ],
+        "astack.config.x__validate__mutmut_2": [
+            111,
+            30,
+            111,
+            72
+        ],
+        "astack.config.x_load_config__mutmut_1": [
+            119,
+            13,
+            119,
+            70
+        ],
+        "astack.config.x_load_config__mutmut_3": [
+            120,
+            12,
+            120,
+            31
+        ],
+        "astack.config.x_load_config__mutmut_5": [
+            121,
+            11,
+            121,
+            29
+        ],
+        "astack.config.x_load_config__mutmut_7": [
+            124,
+            18,
+            124,
+            65
+        ],
+        "astack.config.x_load_config__mutmut_8": [
+            124,
+            32,
+            124,
+            64
+        ],
+        "astack.config.x_load_config__mutmut_12": [
+            126,
+            30,
+            126,
+            71
+        ],
+        "astack.config.x_load_config__mutmut_13": [
+            127,
+            22,
+            127,
+            58
+        ],
+        "astack.config.x_load_config__mutmut_14": [
+            127,
+            36,
+            127,
+            57
+        ],
+        "astack.config.x_load_config__mutmut_16": [
+            127,
+            54,
+            127,
+            56
+        ],
+        "astack.config.x_load_config__mutmut_18": [
+            127,
+            54,
+            127,
+            56
+        ],
+        "astack.config.x_load_config__mutmut_21": [
+            128,
+            21,
+            128,
+            55
+        ],
+        "astack.config.x_load_config__mutmut_22": [
+            128,
+            34,
+            128,
+            54
+        ],
+        "astack.config.x_load_config__mutmut_24": [
+            128,
+            51,
+            128,
+            53
+        ],
+        "astack.config.x_load_config__mutmut_26": [
+            128,
+            51,
+            128,
+            53
+        ]
+    }
+}

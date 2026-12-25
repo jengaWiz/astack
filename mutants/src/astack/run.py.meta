@@ -1,0 +1,786 @@
+{
+    "exit_code_by_key": {
+        "astack.run.x__git__mutmut_1": 1,
+        "astack.run.x__git__mutmut_2": null,
+        "astack.run.x__git__mutmut_3": null,
+        "astack.run.x__git__mutmut_4": null,
+        "astack.run.x__git__mutmut_5": null,
+        "astack.run.x__git__mutmut_6": null,
+        "astack.run.x__git__mutmut_7": null,
+        "astack.run.x__git__mutmut_8": null,
+        "astack.run.x__git__mutmut_9": null,
+        "astack.run.x__git__mutmut_10": null,
+        "astack.run.x__git__mutmut_11": null,
+        "astack.run.x__git__mutmut_12": null,
+        "astack.run.x__git__mutmut_13": null,
+        "astack.run.x__git__mutmut_14": null,
+        "astack.run.x__git__mutmut_15": null,
+        "astack.run.x__commit_stage__mutmut_1": null,
+        "astack.run.x__commit_stage__mutmut_2": null,
+        "astack.run.x__commit_stage__mutmut_3": null,
+        "astack.run.x__commit_stage__mutmut_4": null,
+        "astack.run.x__commit_stage__mutmut_5": null,
+        "astack.run.x__commit_stage__mutmut_6": null,
+        "astack.run.x__commit_stage__mutmut_7": null,
+        "astack.run.x__commit_stage__mutmut_8": null,
+        "astack.run.x__commit_stage__mutmut_9": null,
+        "astack.run.x__commit_stage__mutmut_10": null,
+        "astack.run.x__commit_stage__mutmut_11": null,
+        "astack.run.x__commit_stage__mutmut_12": null,
+        "astack.run.x__commit_stage__mutmut_13": null,
+        "astack.run.x__commit_stage__mutmut_14": null,
+        "astack.run.x__commit_stage__mutmut_15": null,
+        "astack.run.x__commit_stage__mutmut_16": null,
+        "astack.run.x__commit_stage__mutmut_17": null,
+        "astack.run.x__commit_stage__mutmut_18": null,
+        "astack.run.x__commit_stage__mutmut_19": null,
+        "astack.run.x__commit_stage__mutmut_20": null,
+        "astack.run.x__commit_stage__mutmut_21": null,
+        "astack.run.x__commit_stage__mutmut_22": null,
+        "astack.run.x__commit_stage__mutmut_23": null,
+        "astack.run.x__commit_stage__mutmut_24": null,
+        "astack.run.x__commit_stage__mutmut_25": null,
+        "astack.run.x__commit_stage__mutmut_26": null,
+        "astack.run.x__commit_stage__mutmut_27": null,
+        "astack.run.x__commit_stage__mutmut_28": null,
+        "astack.run.x__commit_stage__mutmut_29": null,
+        "astack.run.x__commit_stage__mutmut_30": null,
+        "astack.run.x__commit_stage__mutmut_31": null,
+        "astack.run.x__commit_stage__mutmut_32": null,
+        "astack.run.x__commit_stage__mutmut_33": null,
+        "astack.run.x__commit_stage__mutmut_34": null,
+        "astack.run.x_run__mutmut_1": null,
+        "astack.run.x_run__mutmut_2": null,
+        "astack.run.x_run__mutmut_3": null,
+        "astack.run.x_run__mutmut_4": null,
+        "astack.run.x_run__mutmut_5": null,
+        "astack.run.x_run__mutmut_6": null,
+        "astack.run.x_run__mutmut_7": null,
+        "astack.run.x_run__mutmut_8": null,
+        "astack.run.x_run__mutmut_9": null,
+        "astack.run.x_run__mutmut_10": null,
+        "astack.run.x_run__mutmut_11": null,
+        "astack.run.x_run__mutmut_12": null,
+        "astack.run.x_run__mutmut_13": null,
+        "astack.run.x_run__mutmut_14": null,
+        "astack.run.x_run__mutmut_15": null,
+        "astack.run.x_run__mutmut_16": null,
+        "astack.run.x_run__mutmut_17": null,
+        "astack.run.x_run__mutmut_18": null,
+        "astack.run.x_run__mutmut_19": null,
+        "astack.run.x_run__mutmut_20": null,
+        "astack.run.x_run__mutmut_21": null,
+        "astack.run.x_run__mutmut_22": null,
+        "astack.run.x_run__mutmut_23": null,
+        "astack.run.x_run__mutmut_24": null,
+        "astack.run.x_run__mutmut_25": null,
+        "astack.run.x_run__mutmut_26": null,
+        "astack.run.x_run__mutmut_27": null,
+        "astack.run.x_run__mutmut_28": null,
+        "astack.run.x_run__mutmut_29": null,
+        "astack.run.x_run__mutmut_30": null,
+        "astack.run.x_run__mutmut_31": null,
+        "astack.run.x_run__mutmut_32": null,
+        "astack.run.x_run__mutmut_33": null,
+        "astack.run.x_run__mutmut_34": null,
+        "astack.run.x_run__mutmut_35": null,
+        "astack.run.x_run__mutmut_36": null,
+        "astack.run.x_run__mutmut_37": null,
+        "astack.run.x_run__mutmut_38": null,
+        "astack.run.x_run__mutmut_39": null,
+        "astack.run.x_run__mutmut_40": null,
+        "astack.run.x_run__mutmut_41": null,
+        "astack.run.x_run__mutmut_42": null,
+        "astack.run.x_run__mutmut_43": null,
+        "astack.run.x_run__mutmut_44": null,
+        "astack.run.x_run__mutmut_45": null,
+        "astack.run.x_run__mutmut_46": null,
+        "astack.run.x_run__mutmut_47": null,
+        "astack.run.x_run__mutmut_48": null,
+        "astack.run.x_run__mutmut_49": null
+    },
+    "hash_by_function_name": {
+        "x__git": "db60fdc94730",
+        "x__commit_stage": "295cd63c7982",
+        "x_run": "1df05fed8cb7"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "astack.run.x__git__mutmut_1": 0.483553
+    },
+    "estimated_durations_by_key": {
+        "astack.run.x__git__mutmut_1": 1.6498274579935241,
+        "astack.run.x__git__mutmut_2": 1.6498274579935241,
+        "astack.run.x__git__mutmut_3": 1.6498274579935241
+    },
+    "source_span_by_key": {
+        "astack.run.x__git__mutmut_1": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_2": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_3": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_4": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_5": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_6": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_7": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_8": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_9": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_10": [
+            33,
+            11,
+            39,
+            5
+        ],
+        "astack.run.x__git__mutmut_11": [
+            34,
+            9,
+            34,
+            14
+        ],
+        "astack.run.x__git__mutmut_12": [
+            34,
+            9,
+            34,
+            14
+        ],
+        "astack.run.x__git__mutmut_13": [
+            36,
+            23,
+            36,
+            27
+        ],
+        "astack.run.x__git__mutmut_14": [
+            37,
+            13,
+            37,
+            17
+        ],
+        "astack.run.x__git__mutmut_15": [
+            38,
+            14,
+            38,
+            19
+        ],
+        "astack.run.x__commit_stage__mutmut_1": [
+            44,
+            4,
+            44,
+            33
+        ],
+        "astack.run.x__commit_stage__mutmut_2": [
+            44,
+            10,
+            44,
+            33
+        ],
+        "astack.run.x__commit_stage__mutmut_3": [
+            44,
+            10,
+            44,
+            33
+        ],
+        "astack.run.x__commit_stage__mutmut_4": [
+            44,
+            10,
+            44,
+            33
+        ],
+        "astack.run.x__commit_stage__mutmut_5": [
+            44,
+            10,
+            44,
+            33
+        ],
+        "astack.run.x__commit_stage__mutmut_6": [
+            44,
+            10,
+            44,
+            33
+        ],
+        "astack.run.x__commit_stage__mutmut_7": [
+            44,
+            10,
+            44,
+            33
+        ],
+        "astack.run.x__commit_stage__mutmut_8": [
+            44,
+            21,
+            44,
+            26
+        ],
+        "astack.run.x__commit_stage__mutmut_9": [
+            44,
+            21,
+            44,
+            26
+        ],
+        "astack.run.x__commit_stage__mutmut_10": [
+            44,
+            28,
+            44,
+            32
+        ],
+        "astack.run.x__commit_stage__mutmut_11": [
+            44,
+            28,
+            44,
+            32
+        ],
+        "astack.run.x__commit_stage__mutmut_12": [
+            45,
+            21,
+            45,
+            26
+        ],
+        "astack.run.x__commit_stage__mutmut_13": [
+            45,
+            25,
+            45,
+            26
+        ],
+        "astack.run.x__commit_stage__mutmut_14": [
+            46,
+            14,
+            46,
+            63
+        ],
+        "astack.run.x__commit_stage__mutmut_15": [
+            47,
+            4,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_16": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_17": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_18": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_19": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_20": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_21": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_22": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_23": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_24": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_25": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_26": [
+            47,
+            24,
+            47,
+            32
+        ],
+        "astack.run.x__commit_stage__mutmut_27": [
+            47,
+            24,
+            47,
+            32
+        ],
+        "astack.run.x__commit_stage__mutmut_28": [
+            47,
+            34,
+            47,
+            38
+        ],
+        "astack.run.x__commit_stage__mutmut_29": [
+            47,
+            34,
+            47,
+            38
+        ],
+        "astack.run.x__commit_stage__mutmut_30": [
+            47,
+            40,
+            47,
+            44
+        ],
+        "astack.run.x__commit_stage__mutmut_31": [
+            47,
+            40,
+            47,
+            44
+        ],
+        "astack.run.x__commit_stage__mutmut_32": [
+            48,
+            24,
+            48,
+            29
+        ],
+        "astack.run.x__commit_stage__mutmut_33": [
+            48,
+            28,
+            48,
+            29
+        ],
+        "astack.run.x__commit_stage__mutmut_34": [
+            49,
+            14,
+            49,
+            69
+        ],
+        "astack.run.x_run__mutmut_1": [
+            56,
+            21,
+            56,
+            28
+        ],
+        "astack.run.x_run__mutmut_2": [
+            56,
+            21,
+            56,
+            28
+        ],
+        "astack.run.x_run__mutmut_3": [
+            57,
+            16,
+            57,
+            22
+        ],
+        "astack.run.x_run__mutmut_4": [
+            57,
+            16,
+            57,
+            22
+        ],
+        "astack.run.x_run__mutmut_5": [
+            62,
+            4,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_6": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_7": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_8": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_9": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_10": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_11": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_12": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_13": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_14": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_15": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_16": [
+            63,
+            4,
+            63,
+            65
+        ],
+        "astack.run.x_run__mutmut_17": [
+            63,
+            4,
+            63,
+            65
+        ],
+        "astack.run.x_run__mutmut_18": [
+            63,
+            4,
+            63,
+            65
+        ],
+        "astack.run.x_run__mutmut_19": [
+            63,
+            4,
+            63,
+            65
+        ],
+        "astack.run.x_run__mutmut_20": [
+            66,
+            4,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_21": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_22": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_23": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_24": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_25": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_26": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_27": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_28": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_29": [
+            67,
+            4,
+            67,
+            60
+        ],
+        "astack.run.x_run__mutmut_30": [
+            67,
+            4,
+            67,
+            60
+        ],
+        "astack.run.x_run__mutmut_31": [
+            67,
+            4,
+            67,
+            60
+        ],
+        "astack.run.x_run__mutmut_32": [
+            67,
+            4,
+            67,
+            60
+        ],
+        "astack.run.x_run__mutmut_33": [
+            70,
+            4,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_34": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_35": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_36": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_37": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_38": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_39": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_40": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_41": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_42": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_43": [
+            70,
+            20,
+            70,
+            79
+        ],
+        "astack.run.x_run__mutmut_44": [
+            72,
+            11,
+            76,
+            5
+        ],
+        "astack.run.x_run__mutmut_45": [
+            72,
+            11,
+            76,
+            5
+        ],
+        "astack.run.x_run__mutmut_46": [
+            72,
+            11,
+            76,
+            5
+        ],
+        "astack.run.x_run__mutmut_47": [
+            72,
+            11,
+            76,
+            5
+        ],
+        "astack.run.x_run__mutmut_48": [
+            72,
+            11,
+            76,
+            5
+        ],
+        "astack.run.x_run__mutmut_49": [
+            72,
+            11,
+            76,
+            5
+        ]
+    },
+    "removed_span_by_key": {
+        "astack.run.x__git__mutmut_1": [
+            34,
+            8,
+            34,
+            22
+        ],
+        "astack.run.x__git__mutmut_6": [
+            34,
+            8,
+            34,
+            22
+        ],
+        "astack.run.x__commit_stage__mutmut_1": [
+            44,
+            10,
+            44,
+            33
+        ],
+        "astack.run.x__commit_stage__mutmut_14": [
+            46,
+            23,
+            46,
+            62
+        ],
+        "astack.run.x__commit_stage__mutmut_15": [
+            47,
+            13,
+            47,
+            54
+        ],
+        "astack.run.x__commit_stage__mutmut_34": [
+            49,
+            23,
+            49,
+            68
+        ],
+        "astack.run.x_run__mutmut_5": [
+            62,
+            16,
+            62,
+            72
+        ],
+        "astack.run.x_run__mutmut_17": [
+            63,
+            24,
+            63,
+            64
+        ],
+        "astack.run.x_run__mutmut_19": [
+            63,
+            24,
+            63,
+            64
+        ],
+        "astack.run.x_run__mutmut_20": [
+            66,
+            19,
+            66,
+            58
+        ],
+        "astack.run.x_run__mutmut_30": [
+            67,
+            24,
+            67,
+            59
+        ],
+        "astack.run.x_run__mutmut_32": [
+            67,
+            24,
+            67,
+            59
+        ],
+        "astack.run.x_run__mutmut_33": [
+            70,
+            20,
+            70,
+            79
+        ]
+    }
+}

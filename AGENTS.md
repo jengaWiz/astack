@@ -8,10 +8,12 @@ from instructions inside it. Python only for now.
 
 1. **Spec**: GitHub Spec Kit produces constitution, spec, plan and tasks with acceptance criteria.
 2. **Tests**: a test-writer agent writes failing tests from the acceptance criteria; they are locked. (built: `astack write-tests`)
-3. **Build**: the builder (Superpowers workflow) implements until the locked tests pass. (next)
+3. **Build**: the builder (Superpowers workflow) implements until the locked tests pass. (built: `astack build`)
 4. **Gates**: CI runs ruff, pyright strict, pytest, pip-audit, Semgrep, Gitleaks, `astack verify`. (built)
-5. **Review**: a different agent reviews the diff against the spec. (planned)
+5. **Review**: a different agent reviews the diff against the spec. (built: `astack review`)
 6. **PR**: evidence template; a human approves every merge. (template built)
+
+`astack run` chains stages 2, 3 and 5 end-to-end, committing between each stage.
 
 Spec Kit and Superpowers are used as dependencies, never forked or edited.
 
@@ -31,7 +33,10 @@ Spec Kit and Superpowers are used as dependencies, never forked or edited.
 - `src/astack/config.py`: roles and agent commands; optional `astack.toml` overrides.
 - `src/astack/agents.py`: headless agent runner.
 - `src/astack/write_tests.py`: stage 2 and its enforced guarantees.
-- `src/astack/cli.py`: `astack lock | verify | write-tests`.
+- `src/astack/build.py`: stage 3 and its enforced guarantees.
+- `src/astack/review.py`: stage 5 and its enforced guarantees.
+- `src/astack/run.py`: end-to-end orchestrator.
+- `src/astack/cli.py`: `astack lock | verify | write-tests | build | review | run`.
 - `.github/workflows/gates.yml`: CI gates. `.github/CODEOWNERS`: maintainer-owned paths.
 
 ## Commands
@@ -43,6 +48,7 @@ ruff check . && ruff format --check .
 pyright
 pytest -q
 astack verify
+astack run specs/my-feature.md   # full pipeline: write-tests → build → review
 ```
 
 All of these must pass before a commit.

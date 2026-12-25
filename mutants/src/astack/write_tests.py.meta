@@ -1,0 +1,1547 @@
+{
+    "exit_code_by_key": {
+        "astack.write_tests.x__run__mutmut_1": null,
+        "astack.write_tests.x__run__mutmut_2": null,
+        "astack.write_tests.x__run__mutmut_3": null,
+        "astack.write_tests.x__run__mutmut_4": null,
+        "astack.write_tests.x__run__mutmut_5": null,
+        "astack.write_tests.x__run__mutmut_6": null,
+        "astack.write_tests.x__run__mutmut_7": null,
+        "astack.write_tests.x__run__mutmut_8": null,
+        "astack.write_tests.x__run__mutmut_9": null,
+        "astack.write_tests.x__run__mutmut_10": null,
+        "astack.write_tests.x__run__mutmut_11": null,
+        "astack.write_tests.x__run__mutmut_12": null,
+        "astack.write_tests.x__run__mutmut_13": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_1": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_2": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_3": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_4": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_5": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_6": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_7": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_8": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_9": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_10": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_11": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_12": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_13": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_14": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_15": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_16": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_17": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_18": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_19": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_20": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_21": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_22": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_23": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_24": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_25": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_26": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_27": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_28": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_29": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_30": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_31": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_32": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_33": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_34": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_35": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_36": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_37": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_38": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_39": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_40": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_41": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_42": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_43": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_44": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_45": null,
+        "astack.write_tests.x_working_tree_changes__mutmut_46": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_1": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_2": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_3": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_4": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_5": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_6": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_7": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_8": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_9": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_10": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_11": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_12": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_13": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_14": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_15": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_16": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_17": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_18": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_19": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_20": null,
+        "astack.write_tests.x__is_allowed_test_file__mutmut_21": null,
+        "astack.write_tests.x_build_prompt__mutmut_1": null,
+        "astack.write_tests.x_build_prompt__mutmut_2": null,
+        "astack.write_tests.x_build_prompt__mutmut_3": null,
+        "astack.write_tests.x_build_prompt__mutmut_4": null,
+        "astack.write_tests.x_build_prompt__mutmut_5": null,
+        "astack.write_tests.x_build_prompt__mutmut_6": null,
+        "astack.write_tests.x_build_prompt__mutmut_7": null,
+        "astack.write_tests.x_build_prompt__mutmut_8": null,
+        "astack.write_tests.x_build_prompt__mutmut_9": null,
+        "astack.write_tests.x_build_prompt__mutmut_10": null,
+        "astack.write_tests.x_build_prompt__mutmut_11": null,
+        "astack.write_tests.x_build_prompt__mutmut_12": null,
+        "astack.write_tests.x_build_prompt__mutmut_13": null,
+        "astack.write_tests.x_write_tests__mutmut_1": null,
+        "astack.write_tests.x_write_tests__mutmut_2": null,
+        "astack.write_tests.x_write_tests__mutmut_3": null,
+        "astack.write_tests.x_write_tests__mutmut_4": null,
+        "astack.write_tests.x_write_tests__mutmut_5": null,
+        "astack.write_tests.x_write_tests__mutmut_6": null,
+        "astack.write_tests.x_write_tests__mutmut_7": null,
+        "astack.write_tests.x_write_tests__mutmut_8": null,
+        "astack.write_tests.x_write_tests__mutmut_9": null,
+        "astack.write_tests.x_write_tests__mutmut_10": null,
+        "astack.write_tests.x_write_tests__mutmut_11": null,
+        "astack.write_tests.x_write_tests__mutmut_12": null,
+        "astack.write_tests.x_write_tests__mutmut_13": null,
+        "astack.write_tests.x_write_tests__mutmut_14": null,
+        "astack.write_tests.x_write_tests__mutmut_15": null,
+        "astack.write_tests.x_write_tests__mutmut_16": null,
+        "astack.write_tests.x_write_tests__mutmut_17": null,
+        "astack.write_tests.x_write_tests__mutmut_18": null,
+        "astack.write_tests.x_write_tests__mutmut_19": null,
+        "astack.write_tests.x_write_tests__mutmut_20": null,
+        "astack.write_tests.x_write_tests__mutmut_21": null,
+        "astack.write_tests.x_write_tests__mutmut_22": null,
+        "astack.write_tests.x_write_tests__mutmut_23": null,
+        "astack.write_tests.x_write_tests__mutmut_24": null,
+        "astack.write_tests.x_write_tests__mutmut_25": null,
+        "astack.write_tests.x_write_tests__mutmut_26": null,
+        "astack.write_tests.x_write_tests__mutmut_27": null,
+        "astack.write_tests.x_write_tests__mutmut_28": null,
+        "astack.write_tests.x_write_tests__mutmut_29": null,
+        "astack.write_tests.x_write_tests__mutmut_30": null,
+        "astack.write_tests.x_write_tests__mutmut_31": null,
+        "astack.write_tests.x_write_tests__mutmut_32": null,
+        "astack.write_tests.x_write_tests__mutmut_33": null,
+        "astack.write_tests.x_write_tests__mutmut_34": null,
+        "astack.write_tests.x_write_tests__mutmut_35": null,
+        "astack.write_tests.x_write_tests__mutmut_36": null,
+        "astack.write_tests.x_write_tests__mutmut_37": null,
+        "astack.write_tests.x_write_tests__mutmut_38": null,
+        "astack.write_tests.x_write_tests__mutmut_39": null,
+        "astack.write_tests.x_write_tests__mutmut_40": null,
+        "astack.write_tests.x_write_tests__mutmut_41": null,
+        "astack.write_tests.x_write_tests__mutmut_42": null,
+        "astack.write_tests.x_write_tests__mutmut_43": null,
+        "astack.write_tests.x_write_tests__mutmut_44": null,
+        "astack.write_tests.x_write_tests__mutmut_45": null,
+        "astack.write_tests.x_write_tests__mutmut_46": null,
+        "astack.write_tests.x_write_tests__mutmut_47": null,
+        "astack.write_tests.x_write_tests__mutmut_48": null,
+        "astack.write_tests.x_write_tests__mutmut_49": null,
+        "astack.write_tests.x_write_tests__mutmut_50": null,
+        "astack.write_tests.x_write_tests__mutmut_51": null,
+        "astack.write_tests.x_write_tests__mutmut_52": null,
+        "astack.write_tests.x_write_tests__mutmut_53": null,
+        "astack.write_tests.x_write_tests__mutmut_54": null,
+        "astack.write_tests.x_write_tests__mutmut_55": null,
+        "astack.write_tests.x_write_tests__mutmut_56": null,
+        "astack.write_tests.x_write_tests__mutmut_57": null,
+        "astack.write_tests.x_write_tests__mutmut_58": null,
+        "astack.write_tests.x_write_tests__mutmut_59": null,
+        "astack.write_tests.x_write_tests__mutmut_60": null,
+        "astack.write_tests.x_write_tests__mutmut_61": null,
+        "astack.write_tests.x_write_tests__mutmut_62": null,
+        "astack.write_tests.x_write_tests__mutmut_63": null,
+        "astack.write_tests.x_write_tests__mutmut_64": null,
+        "astack.write_tests.x_write_tests__mutmut_65": null,
+        "astack.write_tests.x_write_tests__mutmut_66": null,
+        "astack.write_tests.x_write_tests__mutmut_67": null,
+        "astack.write_tests.x_write_tests__mutmut_68": null,
+        "astack.write_tests.x_write_tests__mutmut_69": null,
+        "astack.write_tests.x_write_tests__mutmut_70": null,
+        "astack.write_tests.x_write_tests__mutmut_71": null,
+        "astack.write_tests.x_write_tests__mutmut_72": null,
+        "astack.write_tests.x_write_tests__mutmut_73": null,
+        "astack.write_tests.x_write_tests__mutmut_74": null,
+        "astack.write_tests.x_write_tests__mutmut_75": null,
+        "astack.write_tests.x_write_tests__mutmut_76": null,
+        "astack.write_tests.x_write_tests__mutmut_77": null,
+        "astack.write_tests.x_write_tests__mutmut_78": null,
+        "astack.write_tests.x_write_tests__mutmut_79": null,
+        "astack.write_tests.x_write_tests__mutmut_80": null,
+        "astack.write_tests.x_write_tests__mutmut_81": null,
+        "astack.write_tests.x_write_tests__mutmut_82": null,
+        "astack.write_tests.x_write_tests__mutmut_83": null,
+        "astack.write_tests.x_write_tests__mutmut_84": null,
+        "astack.write_tests.x_write_tests__mutmut_85": null,
+        "astack.write_tests.x_write_tests__mutmut_86": null,
+        "astack.write_tests.x_write_tests__mutmut_87": null,
+        "astack.write_tests.x_write_tests__mutmut_88": null,
+        "astack.write_tests.x_write_tests__mutmut_89": null,
+        "astack.write_tests.x_write_tests__mutmut_90": null,
+        "astack.write_tests.x_write_tests__mutmut_91": null,
+        "astack.write_tests.x_write_tests__mutmut_92": null
+    },
+    "hash_by_function_name": {
+        "x__run": "993eba7b1125",
+        "x_working_tree_changes": "6b22d627ebd0",
+        "x__is_allowed_test_file": "3a249b8186f5",
+        "x_build_prompt": "8611a72e9de8",
+        "x_write_tests": "0394c8b184dd"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {},
+    "estimated_durations_by_key": {},
+    "source_span_by_key": {
+        "astack.write_tests.x__run__mutmut_1": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_2": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_3": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_4": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_5": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_6": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_7": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_8": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_9": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_10": [
+            56,
+            11,
+            58,
+            5
+        ],
+        "astack.write_tests.x__run__mutmut_11": [
+            57,
+            39,
+            57,
+            43
+        ],
+        "astack.write_tests.x__run__mutmut_12": [
+            57,
+            50,
+            57,
+            54
+        ],
+        "astack.write_tests.x__run__mutmut_13": [
+            57,
+            62,
+            57,
+            67
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_1": [
+            63,
+            4,
+            63,
+            73
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_2": [
+            63,
+            11,
+            63,
+            73
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_3": [
+            63,
+            11,
+            63,
+            73
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_4": [
+            63,
+            11,
+            63,
+            73
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_5": [
+            63,
+            11,
+            63,
+            73
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_6": [
+            63,
+            17,
+            63,
+            22
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_7": [
+            63,
+            17,
+            63,
+            22
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_8": [
+            63,
+            24,
+            63,
+            32
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_9": [
+            63,
+            24,
+            63,
+            32
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_10": [
+            63,
+            34,
+            63,
+            50
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_11": [
+            63,
+            34,
+            63,
+            50
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_12": [
+            63,
+            52,
+            63,
+            59
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_13": [
+            63,
+            52,
+            63,
+            59
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_14": [
+            63,
+            61,
+            63,
+            65
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_15": [
+            63,
+            61,
+            63,
+            65
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_16": [
+            64,
+            22,
+            64,
+            27
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_17": [
+            64,
+            26,
+            64,
+            27
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_18": [
+            65,
+            14,
+            65,
+            86
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_19": [
+            66,
+            4,
+            66,
+            31
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_20": [
+            67,
+            4,
+            67,
+            29
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_21": [
+            68,
+            4,
+            68,
+            37
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_22": [
+            68,
+            14,
+            68,
+            37
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_23": [
+            68,
+            32,
+            68,
+            36
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_24": [
+            69,
+            4,
+            69,
+            9
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_25": [
+            69,
+            8,
+            69,
+            9
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_26": [
+            70,
+            11,
+            70,
+            26
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_27": [
+            71,
+            8,
+            71,
+            26
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_28": [
+            72,
+            8,
+            72,
+            14
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_29": [
+            72,
+            8,
+            72,
+            14
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_30": [
+            72,
+            13,
+            72,
+            14
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_31": [
+            73,
+            11,
+            73,
+            20
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_32": [
+            74,
+            12,
+            74,
+            20
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_33": [
+            75,
+            8,
+            75,
+            43
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_34": [
+            75,
+            30,
+            75,
+            31
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_35": [
+            75,
+            40,
+            75,
+            41
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_36": [
+            76,
+            17,
+            76,
+            25
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_37": [
+            76,
+            21,
+            76,
+            25
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_38": [
+            77,
+            12,
+            77,
+            31
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_39": [
+            79,
+            12,
+            79,
+            29
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_40": [
+            80,
+            22,
+            80,
+            23
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_41": [
+            80,
+            25,
+            80,
+            27
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_42": [
+            80,
+            28,
+            80,
+            32
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_43": [
+            80,
+            28,
+            80,
+            32
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_44": [
+            81,
+            16,
+            81,
+            22
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_45": [
+            81,
+            16,
+            81,
+            22
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_46": [
+            81,
+            21,
+            81,
+            22
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_1": [
+            86,
+            4,
+            86,
+            27
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_2": [
+            86,
+            8,
+            86,
+            27
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_3": [
+            87,
+            4,
+            87,
+            35
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_4": [
+            87,
+            11,
+            87,
+            35
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_5": [
+            88,
+            4,
+            88,
+            88
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_6": [
+            88,
+            13,
+            88,
+            88
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_7": [
+            88,
+            39,
+            88,
+            53
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_8": [
+            88,
+            70,
+            88,
+            88
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_9": [
+            89,
+            4,
+            89,
+            89
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_10": [
+            89,
+            12,
+            89,
+            89
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_11": [
+            89,
+            13,
+            89,
+            61
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_12": [
+            89,
+            13,
+            89,
+            39
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_13": [
+            89,
+            31,
+            89,
+            38
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_14": [
+            89,
+            31,
+            89,
+            38
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_15": [
+            89,
+            52,
+            89,
+            61
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_16": [
+            89,
+            56,
+            89,
+            61
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_17": [
+            89,
+            56,
+            89,
+            61
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_18": [
+            89,
+            72,
+            89,
+            89
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_19": [
+            89,
+            76,
+            89,
+            89
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_20": [
+            89,
+            76,
+            89,
+            89
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_21": [
+            90,
+            11,
+            90,
+            27
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_1": [
+            95,
+            8,
+            95,
+            52
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_2": [
+            95,
+            15,
+            95,
+            52
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_3": [
+            95,
+            44,
+            95,
+            51
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_4": [
+            95,
+            44,
+            95,
+            51
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_5": [
+            97,
+            14,
+            97,
+            64
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_6": [
+            98,
+            7,
+            98,
+            23
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_7": [
+            99,
+            14,
+            99,
+            55
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_8": [
+            100,
+            11,
+            100,
+            91
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_9": [
+            100,
+            11,
+            100,
+            91
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_10": [
+            100,
+            11,
+            100,
+            91
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_11": [
+            100,
+            11,
+            100,
+            91
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_12": [
+            100,
+            11,
+            100,
+            91
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_13": [
+            100,
+            11,
+            100,
+            91
+        ],
+        "astack.write_tests.x_write_tests__mutmut_1": [
+            107,
+            21,
+            107,
+            28
+        ],
+        "astack.write_tests.x_write_tests__mutmut_2": [
+            107,
+            21,
+            107,
+            28
+        ],
+        "astack.write_tests.x_write_tests__mutmut_3": [
+            110,
+            4,
+            110,
+            51
+        ],
+        "astack.write_tests.x_write_tests__mutmut_4": [
+            110,
+            25,
+            110,
+            51
+        ],
+        "astack.write_tests.x_write_tests__mutmut_5": [
+            111,
+            7,
+            111,
+            27
+        ],
+        "astack.write_tests.x_write_tests__mutmut_6": [
+            112,
+            14,
+            112,
+            82
+        ],
+        "astack.write_tests.x_write_tests__mutmut_7": [
+            112,
+            25,
+            112,
+            81
+        ],
+        "astack.write_tests.x_write_tests__mutmut_8": [
+            112,
+            25,
+            112,
+            81
+        ],
+        "astack.write_tests.x_write_tests__mutmut_9": [
+            114,
+            4,
+            114,
+            47
+        ],
+        "astack.write_tests.x_write_tests__mutmut_10": [
+            114,
+            13,
+            114,
+            47
+        ],
+        "astack.write_tests.x_write_tests__mutmut_11": [
+            114,
+            13,
+            114,
+            47
+        ],
+        "astack.write_tests.x_write_tests__mutmut_12": [
+            114,
+            13,
+            114,
+            47
+        ],
+        "astack.write_tests.x_write_tests__mutmut_13": [
+            114,
+            13,
+            114,
+            47
+        ],
+        "astack.write_tests.x_write_tests__mutmut_14": [
+            115,
+            4,
+            115,
+            53
+        ],
+        "astack.write_tests.x_write_tests__mutmut_15": [
+            115,
+            20,
+            115,
+            53
+        ],
+        "astack.write_tests.x_write_tests__mutmut_16": [
+            115,
+            39,
+            115,
+            52
+        ],
+        "astack.write_tests.x_write_tests__mutmut_17": [
+            115,
+            39,
+            115,
+            52
+        ],
+        "astack.write_tests.x_write_tests__mutmut_18": [
+            116,
+            4,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_19": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_20": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_21": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_22": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_23": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_24": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_25": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_26": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_27": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_28": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_29": [
+            117,
+            7,
+            117,
+            20
+        ],
+        "astack.write_tests.x_write_tests__mutmut_30": [
+            118,
+            8,
+            118,
+            66
+        ],
+        "astack.write_tests.x_write_tests__mutmut_31": [
+            118,
+            17,
+            118,
+            66
+        ],
+        "astack.write_tests.x_write_tests__mutmut_32": [
+            118,
+            39,
+            118,
+            43
+        ],
+        "astack.write_tests.x_write_tests__mutmut_33": [
+            118,
+            40,
+            118,
+            43
+        ],
+        "astack.write_tests.x_write_tests__mutmut_34": [
+            118,
+            49,
+            118,
+            66
+        ],
+        "astack.write_tests.x_write_tests__mutmut_35": [
+            118,
+            49,
+            118,
+            66
+        ],
+        "astack.write_tests.x_write_tests__mutmut_36": [
+            119,
+            14,
+            119,
+            86
+        ],
+        "astack.write_tests.x_write_tests__mutmut_37": [
+            121,
+            4,
+            121,
+            51
+        ],
+        "astack.write_tests.x_write_tests__mutmut_38": [
+            121,
+            25,
+            121,
+            51
+        ],
+        "astack.write_tests.x_write_tests__mutmut_39": [
+            123,
+            14,
+            125,
+            9
+        ],
+        "astack.write_tests.x_write_tests__mutmut_40": [
+            124,
+            12,
+            124,
+            91
+        ],
+        "astack.write_tests.x_write_tests__mutmut_41": [
+            124,
+            12,
+            124,
+            62
+        ],
+        "astack.write_tests.x_write_tests__mutmut_42": [
+            124,
+            12,
+            124,
+            62
+        ],
+        "astack.write_tests.x_write_tests__mutmut_43": [
+            124,
+            65,
+            124,
+            91
+        ],
+        "astack.write_tests.x_write_tests__mutmut_44": [
+            124,
+            65,
+            124,
+            69
+        ],
+        "astack.write_tests.x_write_tests__mutmut_45": [
+            124,
+            75,
+            124,
+            90
+        ],
+        "astack.write_tests.x_write_tests__mutmut_46": [
+            126,
+            4,
+            126,
+            85
+        ],
+        "astack.write_tests.x_write_tests__mutmut_47": [
+            126,
+            14,
+            126,
+            85
+        ],
+        "astack.write_tests.x_write_tests__mutmut_48": [
+            126,
+            45,
+            126,
+            84
+        ],
+        "astack.write_tests.x_write_tests__mutmut_49": [
+            126,
+            49,
+            126,
+            84
+        ],
+        "astack.write_tests.x_write_tests__mutmut_50": [
+            126,
+            49,
+            126,
+            84
+        ],
+        "astack.write_tests.x_write_tests__mutmut_51": [
+            126,
+            49,
+            126,
+            84
+        ],
+        "astack.write_tests.x_write_tests__mutmut_52": [
+            126,
+            49,
+            126,
+            84
+        ],
+        "astack.write_tests.x_write_tests__mutmut_53": [
+            128,
+            14,
+            128,
+            94
+        ],
+        "astack.write_tests.x_write_tests__mutmut_54": [
+            128,
+            25,
+            128,
+            93
+        ],
+        "astack.write_tests.x_write_tests__mutmut_55": [
+            128,
+            25,
+            128,
+            72
+        ],
+        "astack.write_tests.x_write_tests__mutmut_56": [
+            128,
+            25,
+            128,
+            72
+        ],
+        "astack.write_tests.x_write_tests__mutmut_57": [
+            128,
+            75,
+            128,
+            93
+        ],
+        "astack.write_tests.x_write_tests__mutmut_58": [
+            128,
+            75,
+            128,
+            79
+        ],
+        "astack.write_tests.x_write_tests__mutmut_59": [
+            129,
+            4,
+            129,
+            33
+        ],
+        "astack.write_tests.x_write_tests__mutmut_60": [
+            129,
+            16,
+            129,
+            33
+        ],
+        "astack.write_tests.x_write_tests__mutmut_61": [
+            130,
+            7,
+            130,
+            20
+        ],
+        "astack.write_tests.x_write_tests__mutmut_62": [
+            131,
+            14,
+            131,
+            76
+        ],
+        "astack.write_tests.x_write_tests__mutmut_63": [
+            133,
+            4,
+            133,
+            72
+        ],
+        "astack.write_tests.x_write_tests__mutmut_64": [
+            133,
+            10,
+            133,
+            72
+        ],
+        "astack.write_tests.x_write_tests__mutmut_65": [
+            133,
+            10,
+            133,
+            72
+        ],
+        "astack.write_tests.x_write_tests__mutmut_66": [
+            133,
+            10,
+            133,
+            72
+        ],
+        "astack.write_tests.x_write_tests__mutmut_67": [
+            133,
+            10,
+            133,
+            72
+        ],
+        "astack.write_tests.x_write_tests__mutmut_68": [
+            133,
+            32,
+            133,
+            36
+        ],
+        "astack.write_tests.x_write_tests__mutmut_69": [
+            133,
+            32,
+            133,
+            36
+        ],
+        "astack.write_tests.x_write_tests__mutmut_70": [
+            133,
+            38,
+            133,
+            46
+        ],
+        "astack.write_tests.x_write_tests__mutmut_71": [
+            133,
+            38,
+            133,
+            46
+        ],
+        "astack.write_tests.x_write_tests__mutmut_72": [
+            133,
+            48,
+            133,
+            52
+        ],
+        "astack.write_tests.x_write_tests__mutmut_73": [
+            133,
+            48,
+            133,
+            52
+        ],
+        "astack.write_tests.x_write_tests__mutmut_74": [
+            134,
+            21,
+            134,
+            26
+        ],
+        "astack.write_tests.x_write_tests__mutmut_75": [
+            134,
+            25,
+            134,
+            26
+        ],
+        "astack.write_tests.x_write_tests__mutmut_76": [
+            135,
+            14,
+            135,
+            94
+        ],
+        "astack.write_tests.x_write_tests__mutmut_77": [
+            135,
+            25,
+            135,
+            93
+        ],
+        "astack.write_tests.x_write_tests__mutmut_78": [
+            135,
+            25,
+            135,
+            93
+        ],
+        "astack.write_tests.x_write_tests__mutmut_79": [
+            136,
+            22,
+            136,
+            28
+        ],
+        "astack.write_tests.x_write_tests__mutmut_80": [
+            137,
+            14,
+            137,
+            87
+        ],
+        "astack.write_tests.x_write_tests__mutmut_81": [
+            139,
+            4,
+            139,
+            68
+        ],
+        "astack.write_tests.x_write_tests__mutmut_82": [
+            139,
+            11,
+            139,
+            68
+        ],
+        "astack.write_tests.x_write_tests__mutmut_83": [
+            139,
+            11,
+            139,
+            68
+        ],
+        "astack.write_tests.x_write_tests__mutmut_84": [
+            139,
+            11,
+            139,
+            68
+        ],
+        "astack.write_tests.x_write_tests__mutmut_85": [
+            139,
+            11,
+            139,
+            68
+        ],
+        "astack.write_tests.x_write_tests__mutmut_86": [
+            139,
+            33,
+            139,
+            41
+        ],
+        "astack.write_tests.x_write_tests__mutmut_87": [
+            140,
+            11,
+            140,
+            71
+        ],
+        "astack.write_tests.x_write_tests__mutmut_88": [
+            140,
+            11,
+            140,
+            71
+        ],
+        "astack.write_tests.x_write_tests__mutmut_89": [
+            140,
+            11,
+            140,
+            71
+        ],
+        "astack.write_tests.x_write_tests__mutmut_90": [
+            140,
+            11,
+            140,
+            71
+        ],
+        "astack.write_tests.x_write_tests__mutmut_91": [
+            140,
+            11,
+            140,
+            71
+        ],
+        "astack.write_tests.x_write_tests__mutmut_92": [
+            140,
+            11,
+            140,
+            71
+        ]
+    },
+    "removed_span_by_key": {
+        "astack.write_tests.x_working_tree_changes__mutmut_1": [
+            63,
+            11,
+            63,
+            73
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_2": [
+            63,
+            16,
+            63,
+            66
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_4": [
+            63,
+            16,
+            63,
+            66
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_18": [
+            65,
+            25,
+            65,
+            85
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_19": [
+            66,
+            26,
+            66,
+            31
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_20": [
+            67,
+            24,
+            67,
+            29
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_21": [
+            68,
+            14,
+            68,
+            37
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_27": [
+            71,
+            16,
+            71,
+            26
+        ],
+        "astack.write_tests.x_working_tree_changes__mutmut_33": [
+            75,
+            23,
+            75,
+            43
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_1": [
+            86,
+            8,
+            86,
+            27
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_3": [
+            87,
+            11,
+            87,
+            35
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_5": [
+            88,
+            13,
+            88,
+            88
+        ],
+        "astack.write_tests.x__is_allowed_test_file__mutmut_9": [
+            89,
+            12,
+            89,
+            89
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_1": [
+            95,
+            15,
+            95,
+            52
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_5": [
+            97,
+            25,
+            97,
+            63
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_7": [
+            99,
+            25,
+            99,
+            54
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_9": [
+            100,
+            55,
+            100,
+            79
+        ],
+        "astack.write_tests.x_build_prompt__mutmut_12": [
+            100,
+            55,
+            100,
+            79
+        ],
+        "astack.write_tests.x_write_tests__mutmut_3": [
+            110,
+            25,
+            110,
+            51
+        ],
+        "astack.write_tests.x_write_tests__mutmut_9": [
+            114,
+            13,
+            114,
+            47
+        ],
+        "astack.write_tests.x_write_tests__mutmut_14": [
+            115,
+            20,
+            115,
+            53
+        ],
+        "astack.write_tests.x_write_tests__mutmut_18": [
+            116,
+            13,
+            116,
+            60
+        ],
+        "astack.write_tests.x_write_tests__mutmut_30": [
+            118,
+            17,
+            118,
+            66
+        ],
+        "astack.write_tests.x_write_tests__mutmut_36": [
+            119,
+            25,
+            119,
+            85
+        ],
+        "astack.write_tests.x_write_tests__mutmut_37": [
+            121,
+            25,
+            121,
+            51
+        ],
+        "astack.write_tests.x_write_tests__mutmut_39": [
+            124,
+            12,
+            124,
+            91
+        ],
+        "astack.write_tests.x_write_tests__mutmut_43": [
+            124,
+            75,
+            124,
+            90
+        ],
+        "astack.write_tests.x_write_tests__mutmut_46": [
+            126,
+            14,
+            126,
+            85
+        ],
+        "astack.write_tests.x_write_tests__mutmut_47": [
+            126,
+            21,
+            126,
+            84
+        ],
+        "astack.write_tests.x_write_tests__mutmut_53": [
+            128,
+            25,
+            128,
+            93
+        ],
+        "astack.write_tests.x_write_tests__mutmut_59": [
+            129,
+            16,
+            129,
+            33
+        ],
+        "astack.write_tests.x_write_tests__mutmut_62": [
+            131,
+            25,
+            131,
+            75
+        ],
+        "astack.write_tests.x_write_tests__mutmut_63": [
+            133,
+            10,
+            133,
+            72
+        ],
+        "astack.write_tests.x_write_tests__mutmut_64": [
+            133,
+            15,
+            133,
+            65
+        ],
+        "astack.write_tests.x_write_tests__mutmut_66": [
+            133,
+            15,
+            133,
+            65
+        ],
+        "astack.write_tests.x_write_tests__mutmut_80": [
+            137,
+            25,
+            137,
+            86
+        ],
+        "astack.write_tests.x_write_tests__mutmut_81": [
+            139,
+            11,
+            139,
+            68
+        ],
+        "astack.write_tests.x_write_tests__mutmut_82": [
+            139,
+            32,
+            139,
+            61
+        ],
+        "astack.write_tests.x_write_tests__mutmut_84": [
+            139,
+            32,
+            139,
+            61
+        ]
+    }
+}
