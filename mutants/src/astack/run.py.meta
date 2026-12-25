@@ -1,11 +1,11 @@
 {
     "exit_code_by_key": {
         "astack.run.x__git__mutmut_1": 1,
-        "astack.run.x__git__mutmut_2": null,
-        "astack.run.x__git__mutmut_3": null,
-        "astack.run.x__git__mutmut_4": null,
+        "astack.run.x__git__mutmut_2": 1,
+        "astack.run.x__git__mutmut_3": 0,
+        "astack.run.x__git__mutmut_4": 0,
         "astack.run.x__git__mutmut_5": null,
-        "astack.run.x__git__mutmut_6": null,
+        "astack.run.x__git__mutmut_6": 1,
         "astack.run.x__git__mutmut_7": null,
         "astack.run.x__git__mutmut_8": null,
         "astack.run.x__git__mutmut_9": null,
@@ -106,12 +106,20 @@
     },
     "type_check_error_by_key": {},
     "durations_by_key": {
-        "astack.run.x__git__mutmut_1": 0.483553
+        "astack.run.x__git__mutmut_1": 0.483553,
+        "astack.run.x__git__mutmut_2": 0.558741,
+        "astack.run.x__git__mutmut_3": 3.301939,
+        "astack.run.x__git__mutmut_4": 3.347427,
+        "astack.run.x__git__mutmut_6": 0.709867
     },
     "estimated_durations_by_key": {
         "astack.run.x__git__mutmut_1": 1.6498274579935241,
         "astack.run.x__git__mutmut_2": 1.6498274579935241,
-        "astack.run.x__git__mutmut_3": 1.6498274579935241
+        "astack.run.x__git__mutmut_3": 1.6498274579935241,
+        "astack.run.x__git__mutmut_4": 1.6498274579935241,
+        "astack.run.x__git__mutmut_5": 1.6498274579935241,
+        "astack.run.x__git__mutmut_6": 1.6498274579935241,
+        "astack.run.x__git__mutmut_7": 1.6498274579935241
     },
     "source_span_by_key": {
         "astack.run.x__git__mutmut_1": [
