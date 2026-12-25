@@ -9,3 +9,5 @@ build/
 .ruff_cache/
 .DS_Store
 HANDOFF.md
+mutants/
+.mutmut-cache/
