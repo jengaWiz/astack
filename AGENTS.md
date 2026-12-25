@@ -36,7 +36,10 @@ Spec Kit and Superpowers are used as dependencies, never forked or edited.
 - `src/astack/build.py`: stage 3 and its enforced guarantees.
 - `src/astack/review.py`: stage 5 and its enforced guarantees.
 - `src/astack/run.py`: end-to-end orchestrator.
-- `src/astack/cli.py`: `astack lock | verify | write-tests | build | review | run`.
+- `src/astack/mutate.py`: mutation testing gate wrapping mutmut.
+- `src/astack/benchmark.py`: benchmark runner comparing plain-agent vs astack pipeline.
+- `benchmarks/tasks/`: 6 coding tasks with specs and hidden tests for shadowdiff.
+- `src/astack/cli.py`: `astack lock | verify | write-tests | build | review | run | mutate | benchmark`.
 - `.github/workflows/gates.yml`: CI gates. `.github/CODEOWNERS`: maintainer-owned paths.
 
 ## Commands
@@ -49,6 +52,8 @@ pyright
 pytest -q
 astack verify
 astack run specs/my-feature.md   # full pipeline: write-tests → build → review
+astack mutate                    # mutation testing gate (requires mutmut)
+astack benchmark <repo-url>     # compare plain-agent vs astack on benchmark tasks
 ```
 
 All of these must pass before a commit.
